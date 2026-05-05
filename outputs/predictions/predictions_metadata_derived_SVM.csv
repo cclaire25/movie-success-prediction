@@ -1,0 +1,677 @@
+title,y_true,y_pred,feature_group,model
+Super Troopers,0,0,metadata_derived,SVM
+Our Family Wedding,0,0,metadata_derived,SVM
+Happily N'Ever After,0,0,metadata_derived,SVM
+The Patriot,1,1,metadata_derived,SVM
+Jason Goes to Hell: The Final Friday,0,0,metadata_derived,SVM
+Demonic,0,0,metadata_derived,SVM
+Friends with Money,0,0,metadata_derived,SVM
+Eyes Wide Shut,1,1,metadata_derived,SVM
+Recess: School's Out,0,0,metadata_derived,SVM
+Muppets from Space,0,0,metadata_derived,SVM
+Knight and Day,1,1,metadata_derived,SVM
+Run Lola Run,0,0,metadata_derived,SVM
+Flash Gordon,0,0,metadata_derived,SVM
+Girl with a Pearl Earring,0,0,metadata_derived,SVM
+City of Angels,1,1,metadata_derived,SVM
+Kill the Messenger,0,0,metadata_derived,SVM
+Rat Race,1,1,metadata_derived,SVM
+We Were Soldiers,1,1,metadata_derived,SVM
+Osmosis Jones,0,1,metadata_derived,SVM
+The Village,1,1,metadata_derived,SVM
+Safe Haven,1,1,metadata_derived,SVM
+Diary of a Wimpy Kid,1,1,metadata_derived,SVM
+Deuce Bigalow: Male Gigolo,1,0,metadata_derived,SVM
+Shrek the Third,1,1,metadata_derived,SVM
+Daddy's Home,1,1,metadata_derived,SVM
+Revolutionary Road,1,1,metadata_derived,SVM
+The Muppets,1,1,metadata_derived,SVM
+Young Frankenstein,1,0,metadata_derived,SVM
+K-19: The Widowmaker,0,1,metadata_derived,SVM
+Runaway Bride,1,1,metadata_derived,SVM
+The Last Exorcism Part II,0,0,metadata_derived,SVM
+Midnight Run,0,1,metadata_derived,SVM
+Chasing Amy,0,0,metadata_derived,SVM
+Jersey Boys,1,0,metadata_derived,SVM
+Superbabies: Baby Geniuses 2,0,0,metadata_derived,SVM
+The Charge of the Light Brigade,0,0,metadata_derived,SVM
+Donovan's Reef,0,0,metadata_derived,SVM
+After.Life,0,0,metadata_derived,SVM
+Detroit Rock City,0,0,metadata_derived,SVM
+V for Vendetta,1,1,metadata_derived,SVM
+House on Haunted Hill,0,0,metadata_derived,SVM
+White Squall,0,0,metadata_derived,SVM
+No Strings Attached,1,1,metadata_derived,SVM
+Jaws,1,1,metadata_derived,SVM
+The Diving Bell and the Butterfly,0,0,metadata_derived,SVM
+Sleep Dealer,0,0,metadata_derived,SVM
+Crocodile Dundee,1,0,metadata_derived,SVM
+I Am Legend,1,1,metadata_derived,SVM
+Bangkok Dangerous,0,0,metadata_derived,SVM
+The Best Years of Our Lives,0,0,metadata_derived,SVM
+Romeo + Juliet,1,1,metadata_derived,SVM
+Dazed and Confused,0,0,metadata_derived,SVM
+The Rage: Carrie 2,0,0,metadata_derived,SVM
+Silent House,0,0,metadata_derived,SVM
+The Long Riders,0,0,metadata_derived,SVM
+Brokeback Mountain,1,1,metadata_derived,SVM
+Get Him to the Greek,1,1,metadata_derived,SVM
+Just Married,1,0,metadata_derived,SVM
+Session 9,0,0,metadata_derived,SVM
+Lockout,0,0,metadata_derived,SVM
+Rock Star,0,0,metadata_derived,SVM
+The Matador,0,0,metadata_derived,SVM
+Gods of Egypt,1,1,metadata_derived,SVM
+42,1,1,metadata_derived,SVM
+Annie,1,1,metadata_derived,SVM
+The Dukes of Hazzard,1,1,metadata_derived,SVM
+Raising Victor Vargas,0,0,metadata_derived,SVM
+Out of Africa,1,1,metadata_derived,SVM
+Monster-in-Law,1,1,metadata_derived,SVM
+Final Fantasy: The Spirits Within,1,1,metadata_derived,SVM
+Chariots of Fire,1,0,metadata_derived,SVM
+Paranormal Activity,1,0,metadata_derived,SVM
+Dark Shadows,1,1,metadata_derived,SVM
+Chloe,0,0,metadata_derived,SVM
+Superman Returns,1,1,metadata_derived,SVM
+Friday the 13th Part VII: The New Blood,0,0,metadata_derived,SVM
+The Lion King,1,1,metadata_derived,SVM
+Ray,1,1,metadata_derived,SVM
+The Big Wedding,0,0,metadata_derived,SVM
+The Curious Case of Benjamin Button,1,1,metadata_derived,SVM
+The Expendables 3,1,1,metadata_derived,SVM
+The Town,1,1,metadata_derived,SVM
+Mary Poppins,1,1,metadata_derived,SVM
+The Lives of Others,1,0,metadata_derived,SVM
+Zoolander,1,1,metadata_derived,SVM
+Aloft,0,0,metadata_derived,SVM
+Predators,1,1,metadata_derived,SVM
+Black or White,0,0,metadata_derived,SVM
+Thor: The Dark World,1,1,metadata_derived,SVM
+Freddy's Dead: The Final Nightmare,0,0,metadata_derived,SVM
+Ayurveda: Art of Being,0,0,metadata_derived,SVM
+The Simpsons Movie,1,1,metadata_derived,SVM
+Hook,1,1,metadata_derived,SVM
+Arbitrage,0,0,metadata_derived,SVM
+This Is England,0,0,metadata_derived,SVM
+Hitman,1,1,metadata_derived,SVM
+Self/less,0,1,metadata_derived,SVM
+The Living Daylights,1,1,metadata_derived,SVM
+Driving Miss Daisy,1,0,metadata_derived,SVM
+Jackie Brown,0,1,metadata_derived,SVM
+Opal Dream,0,0,metadata_derived,SVM
+Robin Hood,1,1,metadata_derived,SVM
+Aladdin,1,1,metadata_derived,SVM
+Barbershop,1,0,metadata_derived,SVM
+Atlas Shrugged Part III: Who is John Galt?,0,0,metadata_derived,SVM
+Tomorrowland,1,1,metadata_derived,SVM
+Saving Silverman,0,0,metadata_derived,SVM
+Spider-Man,1,1,metadata_derived,SVM
+The Extra Man,0,0,metadata_derived,SVM
+Open Water,1,0,metadata_derived,SVM
+The Hunt for Red October,1,1,metadata_derived,SVM
+Johnny English Reborn,1,1,metadata_derived,SVM
+Serenity,0,1,metadata_derived,SVM
+Before Midnight,0,0,metadata_derived,SVM
+My Name Is Khan,0,0,metadata_derived,SVM
+Major League,0,0,metadata_derived,SVM
+Chasing Papi,0,0,metadata_derived,SVM
+Inchon,0,0,metadata_derived,SVM
+Song One,0,0,metadata_derived,SVM
+This Means War,1,1,metadata_derived,SVM
+U-571,1,1,metadata_derived,SVM
+The Yellow Handkerchief,0,0,metadata_derived,SVM
+I Am Number Four,1,1,metadata_derived,SVM
+Grudge Match,0,1,metadata_derived,SVM
+The Tree of Life,1,1,metadata_derived,SVM
+Kiss Kiss Bang Bang,0,1,metadata_derived,SVM
+Anaconda,1,1,metadata_derived,SVM
+Stripes,1,0,metadata_derived,SVM
+The Ugly Truth,1,1,metadata_derived,SVM
+Highlander: The Final Dimension,0,0,metadata_derived,SVM
+Charlie and the Chocolate Factory,1,1,metadata_derived,SVM
+Man on Wire,0,0,metadata_derived,SVM
+I Still Know What You Did Last Summer,0,1,metadata_derived,SVM
+Star Trek,1,1,metadata_derived,SVM
+Match Point,1,1,metadata_derived,SVM
+Fever Pitch,0,0,metadata_derived,SVM
+The Net,1,0,metadata_derived,SVM
+Broken Arrow,1,1,metadata_derived,SVM
+Non-Stop,1,1,metadata_derived,SVM
+The Da Vinci Code,1,1,metadata_derived,SVM
+A Haunted House,1,0,metadata_derived,SVM
+Back to the Future Part III,1,1,metadata_derived,SVM
+Deadfall,0,0,metadata_derived,SVM
+"I, Robot",1,1,metadata_derived,SVM
+Sea of Love,1,0,metadata_derived,SVM
+Whatever Works,0,0,metadata_derived,SVM
+Creepshow,0,0,metadata_derived,SVM
+Pitch Perfect 2,1,1,metadata_derived,SVM
+Rush Hour 2,1,1,metadata_derived,SVM
+Fur: An Imaginary Portrait of Diane Arbus,0,0,metadata_derived,SVM
+The Immigrant,0,0,metadata_derived,SVM
+Labor Day,0,0,metadata_derived,SVM
+Notting Hill,1,1,metadata_derived,SVM
+A Bridge Too Far,0,0,metadata_derived,SVM
+No Country for Old Men,1,1,metadata_derived,SVM
+Waitress,0,0,metadata_derived,SVM
+AVP: Alien vs. Predator,1,1,metadata_derived,SVM
+The Campaign,1,1,metadata_derived,SVM
+Red Eye,1,1,metadata_derived,SVM
+The Way of the Gun,0,0,metadata_derived,SVM
+Did You Hear About the Morgans?,1,1,metadata_derived,SVM
+A Home at the End of the World,0,0,metadata_derived,SVM
+Star Trek: The Motion Picture,1,1,metadata_derived,SVM
+The Social Network,1,1,metadata_derived,SVM
+Ghost Rider,1,1,metadata_derived,SVM
+High Plains Drifter,0,0,metadata_derived,SVM
+Enemy at the Gates,1,1,metadata_derived,SVM
+When Harry Met Sally...,1,1,metadata_derived,SVM
+A Few Good Men,1,1,metadata_derived,SVM
+Swordfish,1,1,metadata_derived,SVM
+Baby Geniuses,0,0,metadata_derived,SVM
+Flubber,1,1,metadata_derived,SVM
+Star Trek: First Contact,1,1,metadata_derived,SVM
+Red Lights,0,0,metadata_derived,SVM
+The Blood of Heroes,0,0,metadata_derived,SVM
+The Lone Ranger,1,1,metadata_derived,SVM
+Higher Ground,0,0,metadata_derived,SVM
+Urban Legend,1,0,metadata_derived,SVM
+The Greatest Show on Earth,0,0,metadata_derived,SVM
+Gandhi,1,0,metadata_derived,SVM
+The Karate Kid,1,1,metadata_derived,SVM
+Drag Me to Hell,1,1,metadata_derived,SVM
+Sleepers,1,1,metadata_derived,SVM
+Like Crazy,0,0,metadata_derived,SVM
+Four Weddings and a Funeral,1,0,metadata_derived,SVM
+From Justin to Kelly,0,0,metadata_derived,SVM
+The Object of My Affection,0,0,metadata_derived,SVM
+The Box,0,0,metadata_derived,SVM
+Flags of Our Fathers,1,1,metadata_derived,SVM
+Charlie St. Cloud,0,1,metadata_derived,SVM
+Hard to Be a God,0,0,metadata_derived,SVM
+She Wore a Yellow Ribbon,0,0,metadata_derived,SVM
+The Act of Killing,0,0,metadata_derived,SVM
+The Orphanage,0,1,metadata_derived,SVM
+Roadside Romeo,0,0,metadata_derived,SVM
+Away We Go,0,0,metadata_derived,SVM
+The Amazing Spider-Man,1,1,metadata_derived,SVM
+Mr. Nice Guy,0,0,metadata_derived,SVM
+The Dark Knight,1,1,metadata_derived,SVM
+The Virginity Hit,0,0,metadata_derived,SVM
+Dangerous Liaisons,0,0,metadata_derived,SVM
+Modern Times,0,0,metadata_derived,SVM
+Paul Blart: Mall Cop,1,1,metadata_derived,SVM
+Herbie Fully Loaded,1,1,metadata_derived,SVM
+Silver Linings Playbook,1,1,metadata_derived,SVM
+An Education,0,0,metadata_derived,SVM
+The Secret Life of Walter Mitty,1,1,metadata_derived,SVM
+The Golden Compass,1,1,metadata_derived,SVM
+Hot Fuzz,1,1,metadata_derived,SVM
+Gangs of New York,1,1,metadata_derived,SVM
+We Are Your Friends,0,0,metadata_derived,SVM
+Snake Eyes,1,1,metadata_derived,SVM
+Harry Brown,0,0,metadata_derived,SVM
+Precious,0,0,metadata_derived,SVM
+Finding Neverland,1,1,metadata_derived,SVM
+Max,0,0,metadata_derived,SVM
+Bolt,1,1,metadata_derived,SVM
+Domestic Disturbance,1,0,metadata_derived,SVM
+Apocalypse Now,1,1,metadata_derived,SVM
+The Polar Express,1,1,metadata_derived,SVM
+The Fifth Element,1,1,metadata_derived,SVM
+The Flowers of War,1,0,metadata_derived,SVM
+Fish Tank,0,0,metadata_derived,SVM
+Step Brothers,1,1,metadata_derived,SVM
+Aloha,0,1,metadata_derived,SVM
+Ice Age: The Meltdown,1,1,metadata_derived,SVM
+Snow Flower and the Secret Fan,0,0,metadata_derived,SVM
+Hanna,1,1,metadata_derived,SVM
+Little White Lies,0,0,metadata_derived,SVM
+Zero Effect,0,0,metadata_derived,SVM
+Top Hat,0,0,metadata_derived,SVM
+Office Space,0,1,metadata_derived,SVM
+Becoming Jane,0,0,metadata_derived,SVM
+Velvet Goldmine,0,0,metadata_derived,SVM
+Harry Potter and the Chamber of Secrets,1,1,metadata_derived,SVM
+Robot & Frank,0,0,metadata_derived,SVM
+Basic Instinct 2,0,1,metadata_derived,SVM
+Over the Hedge,1,1,metadata_derived,SVM
+The Sixth Sense,1,1,metadata_derived,SVM
+Catch-22,0,0,metadata_derived,SVM
+Be Cool,1,1,metadata_derived,SVM
+"The Beast from 20,000 Fathoms",0,0,metadata_derived,SVM
+The Core,1,1,metadata_derived,SVM
+By the Sea,0,0,metadata_derived,SVM
+The Crazies,1,1,metadata_derived,SVM
+Without a Paddle,1,1,metadata_derived,SVM
+Crazy/Beautiful,0,0,metadata_derived,SVM
+Ong Bak 2,0,0,metadata_derived,SVM
+Star Wars: Episode III - Revenge of the Sith,1,1,metadata_derived,SVM
+How the Grinch Stole Christmas,1,1,metadata_derived,SVM
+The Howling,0,0,metadata_derived,SVM
+Pink Flamingos,0,0,metadata_derived,SVM
+Never Let Me Go,0,0,metadata_derived,SVM
+The Counselor,1,0,metadata_derived,SVM
+Hearts in Atlantis,0,0,metadata_derived,SVM
+The Midnight Meat Train,0,0,metadata_derived,SVM
+Tangled,1,1,metadata_derived,SVM
+Fortress,0,0,metadata_derived,SVM
+Cinderella,1,1,metadata_derived,SVM
+Elizabeth,1,0,metadata_derived,SVM
+Catch Me If You Can,1,1,metadata_derived,SVM
+Scream 2,1,1,metadata_derived,SVM
+Twilight,1,1,metadata_derived,SVM
+Cape Fear,1,1,metadata_derived,SVM
+The Amazing Spider-Man 2,1,1,metadata_derived,SVM
+Getaway,0,0,metadata_derived,SVM
+Finding Forrester,1,1,metadata_derived,SVM
+The Gambler,0,0,metadata_derived,SVM
+Cloud Atlas,1,1,metadata_derived,SVM
+Scary Movie 2,1,1,metadata_derived,SVM
+The Transporter Refueled,1,0,metadata_derived,SVM
+Brokedown Palace,0,0,metadata_derived,SVM
+Subway,0,0,metadata_derived,SVM
+Network,0,0,metadata_derived,SVM
+Very Bad Things,0,0,metadata_derived,SVM
+The Eye,1,0,metadata_derived,SVM
+Hart's War,0,0,metadata_derived,SVM
+Anywhere But Here,0,0,metadata_derived,SVM
+Terminator 3: Rise of the Machines,1,1,metadata_derived,SVM
+The Rainmaker,0,1,metadata_derived,SVM
+The Ice Storm,0,0,metadata_derived,SVM
+The Break-Up,1,1,metadata_derived,SVM
+Grosse Pointe Blank,0,1,metadata_derived,SVM
+Eagle Eye,1,1,metadata_derived,SVM
+Brooklyn,1,1,metadata_derived,SVM
+Hotel for Dogs,1,1,metadata_derived,SVM
+1408,1,1,metadata_derived,SVM
+Repo! The Genetic Opera,0,0,metadata_derived,SVM
+Clockstoppers,0,0,metadata_derived,SVM
+The Young Messiah,0,0,metadata_derived,SVM
+The Ghost and the Darkness,1,0,metadata_derived,SVM
+Show Boat,0,0,metadata_derived,SVM
+Diary of a Wimpy Kid: Rodrick Rules,1,0,metadata_derived,SVM
+Pet Sematary,1,0,metadata_derived,SVM
+Valkyrie,1,1,metadata_derived,SVM
+The Holiday,1,1,metadata_derived,SVM
+25th Hour,0,1,metadata_derived,SVM
+Ace Ventura: When Nature Calls,1,1,metadata_derived,SVM
+Sea Rex 3D: Journey to a Prehistoric World,0,0,metadata_derived,SVM
+The Little Vampire,0,0,metadata_derived,SVM
+Asterix at the Olympic Games,1,1,metadata_derived,SVM
+Close Encounters of the Third Kind,1,1,metadata_derived,SVM
+The Phantom of the Opera,1,1,metadata_derived,SVM
+Beyond the Lights,0,0,metadata_derived,SVM
+Hud,0,0,metadata_derived,SVM
+The Horse Whisperer,1,0,metadata_derived,SVM
+The Informant!,0,0,metadata_derived,SVM
+Batman Forever,1,1,metadata_derived,SVM
+DragonHeart,1,1,metadata_derived,SVM
+Killing Zoe,0,0,metadata_derived,SVM
+The Perfect Host,0,0,metadata_derived,SVM
+The Unborn,1,0,metadata_derived,SVM
+The Sweetest Thing,1,1,metadata_derived,SVM
+Ghost Rider: Spirit of Vengeance,1,1,metadata_derived,SVM
+Fatal Attraction,1,1,metadata_derived,SVM
+Baby Boy,0,0,metadata_derived,SVM
+1941,0,0,metadata_derived,SVM
+Tora! Tora! Tora!,0,0,metadata_derived,SVM
+The Mothman Prophecies,1,0,metadata_derived,SVM
+Moby Dick,0,0,metadata_derived,SVM
+88 Minutes,0,0,metadata_derived,SVM
+The Omen,1,0,metadata_derived,SVM
+The Ballad of Cable Hogue,0,0,metadata_derived,SVM
+Bride of Chucky,0,1,metadata_derived,SVM
+Never Back Down,0,0,metadata_derived,SVM
+Max Keeble's Big Move,0,0,metadata_derived,SVM
+The Hours,0,1,metadata_derived,SVM
+Elf,1,1,metadata_derived,SVM
+American Psycho,0,0,metadata_derived,SVM
+Battleship,1,1,metadata_derived,SVM
+Krull,0,0,metadata_derived,SVM
+A Sound of Thunder,0,0,metadata_derived,SVM
+Super,0,0,metadata_derived,SVM
+"First Love, Last Rites",0,0,metadata_derived,SVM
+Aliens in the Attic,1,1,metadata_derived,SVM
+The Other Woman,1,1,metadata_derived,SVM
+The Sitter,0,1,metadata_derived,SVM
+The Passion of the Christ,1,1,metadata_derived,SVM
+Redacted,0,0,metadata_derived,SVM
+Kill Bill: Vol. 2,1,1,metadata_derived,SVM
+Quarantine,0,0,metadata_derived,SVM
+Insidious,1,0,metadata_derived,SVM
+The Perfect Game,0,0,metadata_derived,SVM
+Tucker and Dale vs Evil,0,0,metadata_derived,SVM
+The Black Stallion,0,0,metadata_derived,SVM
+The Order,0,0,metadata_derived,SVM
+Hellboy II: The Golden Army,1,1,metadata_derived,SVM
+L!fe Happens,0,0,metadata_derived,SVM
+Still Alice,0,0,metadata_derived,SVM
+Ice Age,1,1,metadata_derived,SVM
+Family Plot,0,0,metadata_derived,SVM
+47 Ronin,1,1,metadata_derived,SVM
+Home Fries,0,0,metadata_derived,SVM
+While We're Young,0,0,metadata_derived,SVM
+Enough Said,0,0,metadata_derived,SVM
+Silent Hill: Revelation 3D,1,1,metadata_derived,SVM
+Mama,1,1,metadata_derived,SVM
+Schindler's List,1,1,metadata_derived,SVM
+Videodrome,0,0,metadata_derived,SVM
+Chronicle,1,1,metadata_derived,SVM
+Nightcrawler,0,1,metadata_derived,SVM
+Go,0,0,metadata_derived,SVM
+Dick Tracy,1,1,metadata_derived,SVM
+Transformers,1,1,metadata_derived,SVM
+Reno 911!: Miami,0,0,metadata_derived,SVM
+Black Rain,0,0,metadata_derived,SVM
+Spanglish,1,1,metadata_derived,SVM
+High School Musical 2,0,1,metadata_derived,SVM
+1911,0,0,metadata_derived,SVM
+Hostel,1,0,metadata_derived,SVM
+Bringing Down the House,1,0,metadata_derived,SVM
+Coach Carter,1,0,metadata_derived,SVM
+Basquiat,0,0,metadata_derived,SVM
+Safe House,1,1,metadata_derived,SVM
+Where the Wild Things Are,1,1,metadata_derived,SVM
+What Lies Beneath,1,1,metadata_derived,SVM
+Friday the 13th: The Final Chapter,0,0,metadata_derived,SVM
+A Bug's Life,1,1,metadata_derived,SVM
+Johnny English,1,1,metadata_derived,SVM
+Underworld,1,1,metadata_derived,SVM
+The Purge: Anarchy,1,1,metadata_derived,SVM
+The Shawshank Redemption,0,1,metadata_derived,SVM
+Nine 1/2 Weeks,0,0,metadata_derived,SVM
+Up in the Air,1,1,metadata_derived,SVM
+The Assassin,0,0,metadata_derived,SVM
+The Back-Up Plan,1,1,metadata_derived,SVM
+Armored,0,0,metadata_derived,SVM
+Les Misérables,1,1,metadata_derived,SVM
+A Nightmare on Elm Street Part 2: Freddy's Revenge,0,0,metadata_derived,SVM
+Catch a Fire,0,0,metadata_derived,SVM
+The Mummy: Tomb of the Dragon Emperor,1,1,metadata_derived,SVM
+Blade: Trinity,1,1,metadata_derived,SVM
+The Wash,0,0,metadata_derived,SVM
+Race to Witch Mountain,1,1,metadata_derived,SVM
+In the Heart of the Sea,1,1,metadata_derived,SVM
+The Snow Queen,0,0,metadata_derived,SVM
+RED,1,1,metadata_derived,SVM
+Couples Retreat,1,1,metadata_derived,SVM
+The Divide,0,0,metadata_derived,SVM
+Escape from Planet Earth,1,1,metadata_derived,SVM
+Sex Tape,1,1,metadata_derived,SVM
+Righteous Kill,1,0,metadata_derived,SVM
+Kids,0,0,metadata_derived,SVM
+May,0,0,metadata_derived,SVM
+Road Trip,1,1,metadata_derived,SVM
+Four Brothers,1,1,metadata_derived,SVM
+Australia,0,1,metadata_derived,SVM
+House of Flying Daggers,1,1,metadata_derived,SVM
+Only God Forgives,0,0,metadata_derived,SVM
+Neighbors 2: Sorority Rising,1,1,metadata_derived,SVM
+The Incredible Burt Wonderstone,0,1,metadata_derived,SVM
+Salt,1,1,metadata_derived,SVM
+Public Enemies,1,1,metadata_derived,SVM
+Spy Kids: All the Time in the World,1,0,metadata_derived,SVM
+Howards End,0,0,metadata_derived,SVM
+The Legend of Hercules,1,1,metadata_derived,SVM
+Bruce Almighty,1,1,metadata_derived,SVM
+"The Good, the Bad and the Ugly",0,1,metadata_derived,SVM
+The Boondock Saints II: All Saints Day,0,0,metadata_derived,SVM
+Charly,0,0,metadata_derived,SVM
+Sherrybaby,0,0,metadata_derived,SVM
+Lost in Translation,1,1,metadata_derived,SVM
+Batman Begins,1,1,metadata_derived,SVM
+Harry Potter and the Philosopher's Stone,1,1,metadata_derived,SVM
+The Final Destination,1,1,metadata_derived,SVM
+Diary of the Dead,0,0,metadata_derived,SVM
+Basic,0,1,metadata_derived,SVM
+Human Traffic,0,0,metadata_derived,SVM
+Absolute Power,0,1,metadata_derived,SVM
+The Deep End of the Ocean,0,0,metadata_derived,SVM
+Battle for the Planet of the Apes,0,0,metadata_derived,SVM
+Pete's Dragon,1,1,metadata_derived,SVM
+The Crocodile Hunter: Collision Course,0,0,metadata_derived,SVM
+15 Minutes,1,1,metadata_derived,SVM
+Excessive Force,0,0,metadata_derived,SVM
+The Last House on the Left,0,0,metadata_derived,SVM
+"An Alan Smithee Film: Burn, Hollywood, Burn",0,0,metadata_derived,SVM
+Dances with Wolves,1,1,metadata_derived,SVM
+Braveheart,1,1,metadata_derived,SVM
+8 Mile,1,1,metadata_derived,SVM
+Gremlins 2: The New Batch,0,1,metadata_derived,SVM
+My Week with Marilyn,0,0,metadata_derived,SVM
+Down in the Valley,0,0,metadata_derived,SVM
+The Pacifier,1,1,metadata_derived,SVM
+Sicko,0,0,metadata_derived,SVM
+A Cinderella Story,1,1,metadata_derived,SVM
+Scary Movie 4,1,1,metadata_derived,SVM
+Zombieland,1,1,metadata_derived,SVM
+Antitrust,0,0,metadata_derived,SVM
+The History Boys,0,0,metadata_derived,SVM
+GoodFellas,0,1,metadata_derived,SVM
+Event Horizon,0,1,metadata_derived,SVM
+Water for Elephants,1,1,metadata_derived,SVM
+Hot Pursuit,0,1,metadata_derived,SVM
+Here Comes the Boom,1,1,metadata_derived,SVM
+Once Upon a Time in the West,0,1,metadata_derived,SVM
+Far from Heaven,0,0,metadata_derived,SVM
+Beneath the Planet of the Apes,0,0,metadata_derived,SVM
+The Color of Money,1,0,metadata_derived,SVM
+Nebraska,0,0,metadata_derived,SVM
+Boiler Room,0,0,metadata_derived,SVM
+Mr. Popper's Penguins,1,1,metadata_derived,SVM
+The Hurt Locker,0,1,metadata_derived,SVM
+Sausage Party,1,1,metadata_derived,SVM
+Morning Glory,1,0,metadata_derived,SVM
+Wish I Was Here,0,0,metadata_derived,SVM
+How to Train Your Dragon,1,1,metadata_derived,SVM
+Stay Alive,0,0,metadata_derived,SVM
+The Gift,1,0,metadata_derived,SVM
+The Peanuts Movie,1,1,metadata_derived,SVM
+Oceans,0,0,metadata_derived,SVM
+Unforgiven,1,1,metadata_derived,SVM
+And So It Goes,0,0,metadata_derived,SVM
+The Grey,1,1,metadata_derived,SVM
+"Lock, Stock and Two Smoking Barrels",0,0,metadata_derived,SVM
+Tears of the Sun,1,1,metadata_derived,SVM
+The Class,0,0,metadata_derived,SVM
+The Man Who Knew Too Little,0,0,metadata_derived,SVM
+Thirteen,0,0,metadata_derived,SVM
+Divergent,1,1,metadata_derived,SVM
+No Good Deed,1,0,metadata_derived,SVM
+The Bourne Legacy,1,1,metadata_derived,SVM
+Mongol: The Rise of Genghis Khan,0,0,metadata_derived,SVM
+"Hail, Caesar!",1,1,metadata_derived,SVM
+A Most Violent Year,0,1,metadata_derived,SVM
+Epic Movie,1,0,metadata_derived,SVM
+The Hangover,1,1,metadata_derived,SVM
+The Bad News Bears,0,0,metadata_derived,SVM
+Honey,1,1,metadata_derived,SVM
+The Trouble with Harry,0,0,metadata_derived,SVM
+The Perez Family,0,0,metadata_derived,SVM
+The Exorcist,1,1,metadata_derived,SVM
+Head Over Heels,0,0,metadata_derived,SVM
+Soldier,0,0,metadata_derived,SVM
+27 Dresses,1,1,metadata_derived,SVM
+Gracie,0,0,metadata_derived,SVM
+Pirates of the Caribbean: At World's End,1,1,metadata_derived,SVM
+What's Your Number?,0,1,metadata_derived,SVM
+Unbreakable,1,1,metadata_derived,SVM
+Fiza,0,0,metadata_derived,SVM
+Street Kings,1,0,metadata_derived,SVM
+Good Kill,0,0,metadata_derived,SVM
+RockNRolla,0,0,metadata_derived,SVM
+Bloodsport,0,0,metadata_derived,SVM
+Your Sister's Sister,0,0,metadata_derived,SVM
+How to Lose a Guy in 10 Days,1,1,metadata_derived,SVM
+Breakdown,0,0,metadata_derived,SVM
+Step Up 3D,1,1,metadata_derived,SVM
+Welcome to Mooseport,0,0,metadata_derived,SVM
+About Time,1,1,metadata_derived,SVM
+Firewall,1,1,metadata_derived,SVM
+Highlander: Endgame,0,0,metadata_derived,SVM
+Into the Storm,1,1,metadata_derived,SVM
+It's Complicated,1,1,metadata_derived,SVM
+Grindhouse,0,1,metadata_derived,SVM
+The Walk,1,1,metadata_derived,SVM
+Rock of Ages,1,1,metadata_derived,SVM
+Halloween 5: The Revenge of Michael Myers,0,0,metadata_derived,SVM
+The Pirates! In an Adventure with Scientists!,1,1,metadata_derived,SVM
+Hobo with a Shotgun,0,0,metadata_derived,SVM
+True Lies,1,1,metadata_derived,SVM
+The To Do List,0,0,metadata_derived,SVM
+GoldenEye,1,1,metadata_derived,SVM
+Mirrormask,0,0,metadata_derived,SVM
+The Jacket,0,1,metadata_derived,SVM
+Runner Runner,1,1,metadata_derived,SVM
+"Good Night, and Good Luck.",1,0,metadata_derived,SVM
+D-Tox,0,0,metadata_derived,SVM
+Sex Drive,0,0,metadata_derived,SVM
+Journey from the Fall,0,0,metadata_derived,SVM
+The Blair Witch Project,1,0,metadata_derived,SVM
+Friday the 13th: A New Beginning,0,0,metadata_derived,SVM
+Knockaround Guys,0,0,metadata_derived,SVM
+Son of God,1,0,metadata_derived,SVM
+Gangster Squad,1,1,metadata_derived,SVM
+Jeepers Creepers,1,1,metadata_derived,SVM
+Jason X,0,0,metadata_derived,SVM
+The Three Musketeers,1,1,metadata_derived,SVM
+Mallrats,0,0,metadata_derived,SVM
+Flipped,0,0,metadata_derived,SVM
+Brother,0,0,metadata_derived,SVM
+New Nightmare,0,0,metadata_derived,SVM
+Spaced Invaders,0,0,metadata_derived,SVM
+Lucy,1,1,metadata_derived,SVM
+Beerfest,0,0,metadata_derived,SVM
+Death at a Funeral,0,0,metadata_derived,SVM
+The Witch,0,0,metadata_derived,SVM
+Naturally Native,0,0,metadata_derived,SVM
+Æon Flux,1,1,metadata_derived,SVM
+Ladyhawke,0,1,metadata_derived,SVM
+The Impossible,1,1,metadata_derived,SVM
+She Done Him Wrong,0,0,metadata_derived,SVM
+The Hunchback of Notre Dame,1,1,metadata_derived,SVM
+Man of the Year,0,0,metadata_derived,SVM
+Highlander,0,1,metadata_derived,SVM
+Live and Let Die,1,1,metadata_derived,SVM
+Monsters University,1,1,metadata_derived,SVM
+Six-String Samurai,0,0,metadata_derived,SVM
+Dream House,0,1,metadata_derived,SVM
+Birdman,1,1,metadata_derived,SVM
+Porky's,1,0,metadata_derived,SVM
+The Hunger Games: Mockingjay - Part 2,1,1,metadata_derived,SVM
+Epic,1,1,metadata_derived,SVM
+Unfinished Business,0,0,metadata_derived,SVM
+Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,0,0,metadata_derived,SVM
+Stormbreaker,0,0,metadata_derived,SVM
+Awake,0,1,metadata_derived,SVM
+Drive Angry,0,1,metadata_derived,SVM
+A Beautiful Mind,1,1,metadata_derived,SVM
+Shadow Conspiracy,0,0,metadata_derived,SVM
+Flirting with Disaster,0,0,metadata_derived,SVM
+Against the Ropes,0,0,metadata_derived,SVM
+Unleashed,0,1,metadata_derived,SVM
+Center Stage,0,0,metadata_derived,SVM
+A Walk to Remember,0,0,metadata_derived,SVM
+Jersey Girl,0,1,metadata_derived,SVM
+Sahara,1,1,metadata_derived,SVM
+Casablanca,0,0,metadata_derived,SVM
+It's All Gone Pete Tong,0,0,metadata_derived,SVM
+Mean Girls,1,1,metadata_derived,SVM
+Rio 2,1,1,metadata_derived,SVM
+Dogtooth,0,0,metadata_derived,SVM
+Two Brothers,1,0,metadata_derived,SVM
+The Thief and the Cobbler,0,0,metadata_derived,SVM
+The Descendants,1,1,metadata_derived,SVM
+Play It to the Bone,0,0,metadata_derived,SVM
+Pan's Labyrinth,1,1,metadata_derived,SVM
+Friday the 13th Part VI: Jason Lives,0,0,metadata_derived,SVM
+Harry Potter and the Half-Blood Prince,1,1,metadata_derived,SVM
+Tupac: Resurrection,0,0,metadata_derived,SVM
+The Wrestler,0,1,metadata_derived,SVM
+X-Men Origins: Wolverine,1,1,metadata_derived,SVM
+Babe: Pig in the City,1,1,metadata_derived,SVM
+Murderball,0,0,metadata_derived,SVM
+Joy Ride,0,0,metadata_derived,SVM
+Mad Max 2: The Road Warrior,0,1,metadata_derived,SVM
+3000 Miles to Graceland,0,1,metadata_derived,SVM
+The Untouchables,1,1,metadata_derived,SVM
+Cold Mountain,1,1,metadata_derived,SVM
+The Kite Runner,1,0,metadata_derived,SVM
+The Game Plan,1,1,metadata_derived,SVM
+The Haunted Mansion,1,1,metadata_derived,SVM
+Strange Wilderness,0,0,metadata_derived,SVM
+The Flintstones in Viva Rock Vegas,1,0,metadata_derived,SVM
+The Last Emperor,0,0,metadata_derived,SVM
+Home on the Range,1,1,metadata_derived,SVM
+Four Rooms,0,1,metadata_derived,SVM
+A Nightmare on Elm Street 5: The Dream Child,0,0,metadata_derived,SVM
+Ghost,1,1,metadata_derived,SVM
+Freaky Friday,1,1,metadata_derived,SVM
+Transporter 2,1,1,metadata_derived,SVM
+The Road,0,1,metadata_derived,SVM
+Austin Powers: The Spy Who Shagged Me,1,1,metadata_derived,SVM
+The Lovely Bones,1,1,metadata_derived,SVM
+Seven Samurai,0,0,metadata_derived,SVM
+Big Eyes,0,1,metadata_derived,SVM
+The Mechanic,0,1,metadata_derived,SVM
+Mission: Impossible - Ghost Protocol,1,1,metadata_derived,SVM
+Eden Lake,0,0,metadata_derived,SVM
+The Wizard of Oz,0,0,metadata_derived,SVM
+Rocky,1,0,metadata_derived,SVM
+16 Blocks,1,1,metadata_derived,SVM
+Prometheus,1,1,metadata_derived,SVM
+The Visit,1,0,metadata_derived,SVM
+Whip It,0,0,metadata_derived,SVM
+Oliver!,0,0,metadata_derived,SVM
+Troy,1,1,metadata_derived,SVM
+Brigham City,0,0,metadata_derived,SVM
+My Dog Tulip,0,0,metadata_derived,SVM
+The Whole Ten Yards,0,0,metadata_derived,SVM
+"Jeff, Who Lives at Home",0,0,metadata_derived,SVM
+Surf's Up,1,1,metadata_derived,SVM
+Punisher: War Zone,0,1,metadata_derived,SVM
+Dead Poets Society,1,1,metadata_derived,SVM
+The Big Year,0,0,metadata_derived,SVM
+March of the Penguins,1,0,metadata_derived,SVM
+Riddick,1,1,metadata_derived,SVM
+Cars,1,1,metadata_derived,SVM
+Street Fighter: The Legend of Chun-Li,0,0,metadata_derived,SVM
+Scrooged,1,1,metadata_derived,SVM
+The Muppet Christmas Carol,0,1,metadata_derived,SVM
+The Lake House,1,1,metadata_derived,SVM
+Eraserhead,0,0,metadata_derived,SVM
+Cirque du Freak: The Vampire's Assistant,0,0,metadata_derived,SVM
+Y Tu Mamá También,0,0,metadata_derived,SVM
+Cradle 2 the Grave,1,0,metadata_derived,SVM
+National Lampoon’s Van Wilder,0,0,metadata_derived,SVM
+Reds,0,0,metadata_derived,SVM
+Contraband,1,0,metadata_derived,SVM
+Not Another Teen Movie,1,1,metadata_derived,SVM
+Dear John,1,1,metadata_derived,SVM
+The Royal Tenenbaums,1,1,metadata_derived,SVM
+Argo,1,1,metadata_derived,SVM
+Three Kings,1,1,metadata_derived,SVM
+The Quiet,0,0,metadata_derived,SVM
+Mao's Last Dancer,0,0,metadata_derived,SVM
+Madea's Family Reunion,1,0,metadata_derived,SVM
+Taxi to the Dark Side,0,0,metadata_derived,SVM
+Big Miracle,0,0,metadata_derived,SVM
+Rise of the Guardians,1,1,metadata_derived,SVM
+Die Hard 2,1,1,metadata_derived,SVM
+Our Idiot Brother,0,0,metadata_derived,SVM
+The Edge,0,0,metadata_derived,SVM
+Four Christmases,1,1,metadata_derived,SVM
+Butch Cassidy and the Sundance Kid,1,0,metadata_derived,SVM
+Ghost Ship,1,1,metadata_derived,SVM
+Little Man,1,1,metadata_derived,SVM
+Paparazzi,0,0,metadata_derived,SVM
+Underworld: Rise of the Lycans,1,1,metadata_derived,SVM
+Ocean's Thirteen,1,1,metadata_derived,SVM
+Prom Night,0,0,metadata_derived,SVM
+L.A. Confidential,1,1,metadata_derived,SVM
+Saw V,1,1,metadata_derived,SVM
+Dirty Grandpa,1,1,metadata_derived,SVM
+Space Pirate Captain Harlock,0,0,metadata_derived,SVM
+Love Actually,1,1,metadata_derived,SVM

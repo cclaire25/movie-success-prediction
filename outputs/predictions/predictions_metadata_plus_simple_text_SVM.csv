@@ -1,0 +1,677 @@
+title,y_true,y_pred,feature_group,model
+Super Troopers,0,0,metadata_plus_simple_text,SVM
+Our Family Wedding,0,0,metadata_plus_simple_text,SVM
+Happily N'Ever After,0,0,metadata_plus_simple_text,SVM
+The Patriot,1,1,metadata_plus_simple_text,SVM
+Jason Goes to Hell: The Final Friday,0,0,metadata_plus_simple_text,SVM
+Demonic,0,0,metadata_plus_simple_text,SVM
+Friends with Money,0,0,metadata_plus_simple_text,SVM
+Eyes Wide Shut,1,1,metadata_plus_simple_text,SVM
+Recess: School's Out,0,0,metadata_plus_simple_text,SVM
+Muppets from Space,0,0,metadata_plus_simple_text,SVM
+Knight and Day,1,1,metadata_plus_simple_text,SVM
+Run Lola Run,0,0,metadata_plus_simple_text,SVM
+Flash Gordon,0,0,metadata_plus_simple_text,SVM
+Girl with a Pearl Earring,0,0,metadata_plus_simple_text,SVM
+City of Angels,1,1,metadata_plus_simple_text,SVM
+Kill the Messenger,0,0,metadata_plus_simple_text,SVM
+Rat Race,1,1,metadata_plus_simple_text,SVM
+We Were Soldiers,1,1,metadata_plus_simple_text,SVM
+Osmosis Jones,0,1,metadata_plus_simple_text,SVM
+The Village,1,1,metadata_plus_simple_text,SVM
+Safe Haven,1,1,metadata_plus_simple_text,SVM
+Diary of a Wimpy Kid,1,1,metadata_plus_simple_text,SVM
+Deuce Bigalow: Male Gigolo,1,0,metadata_plus_simple_text,SVM
+Shrek the Third,1,1,metadata_plus_simple_text,SVM
+Daddy's Home,1,1,metadata_plus_simple_text,SVM
+Revolutionary Road,1,1,metadata_plus_simple_text,SVM
+The Muppets,1,1,metadata_plus_simple_text,SVM
+Young Frankenstein,1,0,metadata_plus_simple_text,SVM
+K-19: The Widowmaker,0,1,metadata_plus_simple_text,SVM
+Runaway Bride,1,1,metadata_plus_simple_text,SVM
+The Last Exorcism Part II,0,0,metadata_plus_simple_text,SVM
+Midnight Run,0,1,metadata_plus_simple_text,SVM
+Chasing Amy,0,0,metadata_plus_simple_text,SVM
+Jersey Boys,1,0,metadata_plus_simple_text,SVM
+Superbabies: Baby Geniuses 2,0,0,metadata_plus_simple_text,SVM
+The Charge of the Light Brigade,0,0,metadata_plus_simple_text,SVM
+Donovan's Reef,0,0,metadata_plus_simple_text,SVM
+After.Life,0,0,metadata_plus_simple_text,SVM
+Detroit Rock City,0,0,metadata_plus_simple_text,SVM
+V for Vendetta,1,1,metadata_plus_simple_text,SVM
+House on Haunted Hill,0,0,metadata_plus_simple_text,SVM
+White Squall,0,0,metadata_plus_simple_text,SVM
+No Strings Attached,1,1,metadata_plus_simple_text,SVM
+Jaws,1,1,metadata_plus_simple_text,SVM
+The Diving Bell and the Butterfly,0,0,metadata_plus_simple_text,SVM
+Sleep Dealer,0,0,metadata_plus_simple_text,SVM
+Crocodile Dundee,1,0,metadata_plus_simple_text,SVM
+I Am Legend,1,1,metadata_plus_simple_text,SVM
+Bangkok Dangerous,0,0,metadata_plus_simple_text,SVM
+The Best Years of Our Lives,0,0,metadata_plus_simple_text,SVM
+Romeo + Juliet,1,1,metadata_plus_simple_text,SVM
+Dazed and Confused,0,0,metadata_plus_simple_text,SVM
+The Rage: Carrie 2,0,0,metadata_plus_simple_text,SVM
+Silent House,0,0,metadata_plus_simple_text,SVM
+The Long Riders,0,0,metadata_plus_simple_text,SVM
+Brokeback Mountain,1,1,metadata_plus_simple_text,SVM
+Get Him to the Greek,1,1,metadata_plus_simple_text,SVM
+Just Married,1,0,metadata_plus_simple_text,SVM
+Session 9,0,0,metadata_plus_simple_text,SVM
+Lockout,0,0,metadata_plus_simple_text,SVM
+Rock Star,0,0,metadata_plus_simple_text,SVM
+The Matador,0,0,metadata_plus_simple_text,SVM
+Gods of Egypt,1,1,metadata_plus_simple_text,SVM
+42,1,1,metadata_plus_simple_text,SVM
+Annie,1,1,metadata_plus_simple_text,SVM
+The Dukes of Hazzard,1,1,metadata_plus_simple_text,SVM
+Raising Victor Vargas,0,0,metadata_plus_simple_text,SVM
+Out of Africa,1,1,metadata_plus_simple_text,SVM
+Monster-in-Law,1,1,metadata_plus_simple_text,SVM
+Final Fantasy: The Spirits Within,1,1,metadata_plus_simple_text,SVM
+Chariots of Fire,1,0,metadata_plus_simple_text,SVM
+Paranormal Activity,1,0,metadata_plus_simple_text,SVM
+Dark Shadows,1,1,metadata_plus_simple_text,SVM
+Chloe,0,0,metadata_plus_simple_text,SVM
+Superman Returns,1,1,metadata_plus_simple_text,SVM
+Friday the 13th Part VII: The New Blood,0,0,metadata_plus_simple_text,SVM
+The Lion King,1,1,metadata_plus_simple_text,SVM
+Ray,1,1,metadata_plus_simple_text,SVM
+The Big Wedding,0,0,metadata_plus_simple_text,SVM
+The Curious Case of Benjamin Button,1,1,metadata_plus_simple_text,SVM
+The Expendables 3,1,1,metadata_plus_simple_text,SVM
+The Town,1,1,metadata_plus_simple_text,SVM
+Mary Poppins,1,1,metadata_plus_simple_text,SVM
+The Lives of Others,1,0,metadata_plus_simple_text,SVM
+Zoolander,1,1,metadata_plus_simple_text,SVM
+Aloft,0,0,metadata_plus_simple_text,SVM
+Predators,1,1,metadata_plus_simple_text,SVM
+Black or White,0,0,metadata_plus_simple_text,SVM
+Thor: The Dark World,1,1,metadata_plus_simple_text,SVM
+Freddy's Dead: The Final Nightmare,0,0,metadata_plus_simple_text,SVM
+Ayurveda: Art of Being,0,0,metadata_plus_simple_text,SVM
+The Simpsons Movie,1,1,metadata_plus_simple_text,SVM
+Hook,1,1,metadata_plus_simple_text,SVM
+Arbitrage,0,0,metadata_plus_simple_text,SVM
+This Is England,0,0,metadata_plus_simple_text,SVM
+Hitman,1,1,metadata_plus_simple_text,SVM
+Self/less,0,1,metadata_plus_simple_text,SVM
+The Living Daylights,1,1,metadata_plus_simple_text,SVM
+Driving Miss Daisy,1,0,metadata_plus_simple_text,SVM
+Jackie Brown,0,1,metadata_plus_simple_text,SVM
+Opal Dream,0,0,metadata_plus_simple_text,SVM
+Robin Hood,1,1,metadata_plus_simple_text,SVM
+Aladdin,1,1,metadata_plus_simple_text,SVM
+Barbershop,1,0,metadata_plus_simple_text,SVM
+Atlas Shrugged Part III: Who is John Galt?,0,0,metadata_plus_simple_text,SVM
+Tomorrowland,1,1,metadata_plus_simple_text,SVM
+Saving Silverman,0,0,metadata_plus_simple_text,SVM
+Spider-Man,1,1,metadata_plus_simple_text,SVM
+The Extra Man,0,0,metadata_plus_simple_text,SVM
+Open Water,1,0,metadata_plus_simple_text,SVM
+The Hunt for Red October,1,1,metadata_plus_simple_text,SVM
+Johnny English Reborn,1,1,metadata_plus_simple_text,SVM
+Serenity,0,1,metadata_plus_simple_text,SVM
+Before Midnight,0,0,metadata_plus_simple_text,SVM
+My Name Is Khan,0,0,metadata_plus_simple_text,SVM
+Major League,0,0,metadata_plus_simple_text,SVM
+Chasing Papi,0,0,metadata_plus_simple_text,SVM
+Inchon,0,0,metadata_plus_simple_text,SVM
+Song One,0,0,metadata_plus_simple_text,SVM
+This Means War,1,1,metadata_plus_simple_text,SVM
+U-571,1,1,metadata_plus_simple_text,SVM
+The Yellow Handkerchief,0,0,metadata_plus_simple_text,SVM
+I Am Number Four,1,1,metadata_plus_simple_text,SVM
+Grudge Match,0,1,metadata_plus_simple_text,SVM
+The Tree of Life,1,1,metadata_plus_simple_text,SVM
+Kiss Kiss Bang Bang,0,1,metadata_plus_simple_text,SVM
+Anaconda,1,1,metadata_plus_simple_text,SVM
+Stripes,1,0,metadata_plus_simple_text,SVM
+The Ugly Truth,1,1,metadata_plus_simple_text,SVM
+Highlander: The Final Dimension,0,0,metadata_plus_simple_text,SVM
+Charlie and the Chocolate Factory,1,1,metadata_plus_simple_text,SVM
+Man on Wire,0,0,metadata_plus_simple_text,SVM
+I Still Know What You Did Last Summer,0,1,metadata_plus_simple_text,SVM
+Star Trek,1,1,metadata_plus_simple_text,SVM
+Match Point,1,1,metadata_plus_simple_text,SVM
+Fever Pitch,0,0,metadata_plus_simple_text,SVM
+The Net,1,0,metadata_plus_simple_text,SVM
+Broken Arrow,1,1,metadata_plus_simple_text,SVM
+Non-Stop,1,1,metadata_plus_simple_text,SVM
+The Da Vinci Code,1,1,metadata_plus_simple_text,SVM
+A Haunted House,1,0,metadata_plus_simple_text,SVM
+Back to the Future Part III,1,1,metadata_plus_simple_text,SVM
+Deadfall,0,0,metadata_plus_simple_text,SVM
+"I, Robot",1,1,metadata_plus_simple_text,SVM
+Sea of Love,1,0,metadata_plus_simple_text,SVM
+Whatever Works,0,0,metadata_plus_simple_text,SVM
+Creepshow,0,0,metadata_plus_simple_text,SVM
+Pitch Perfect 2,1,1,metadata_plus_simple_text,SVM
+Rush Hour 2,1,1,metadata_plus_simple_text,SVM
+Fur: An Imaginary Portrait of Diane Arbus,0,0,metadata_plus_simple_text,SVM
+The Immigrant,0,0,metadata_plus_simple_text,SVM
+Labor Day,0,0,metadata_plus_simple_text,SVM
+Notting Hill,1,1,metadata_plus_simple_text,SVM
+A Bridge Too Far,0,0,metadata_plus_simple_text,SVM
+No Country for Old Men,1,1,metadata_plus_simple_text,SVM
+Waitress,0,0,metadata_plus_simple_text,SVM
+AVP: Alien vs. Predator,1,1,metadata_plus_simple_text,SVM
+The Campaign,1,1,metadata_plus_simple_text,SVM
+Red Eye,1,1,metadata_plus_simple_text,SVM
+The Way of the Gun,0,0,metadata_plus_simple_text,SVM
+Did You Hear About the Morgans?,1,0,metadata_plus_simple_text,SVM
+A Home at the End of the World,0,0,metadata_plus_simple_text,SVM
+Star Trek: The Motion Picture,1,1,metadata_plus_simple_text,SVM
+The Social Network,1,1,metadata_plus_simple_text,SVM
+Ghost Rider,1,1,metadata_plus_simple_text,SVM
+High Plains Drifter,0,0,metadata_plus_simple_text,SVM
+Enemy at the Gates,1,1,metadata_plus_simple_text,SVM
+When Harry Met Sally...,1,1,metadata_plus_simple_text,SVM
+A Few Good Men,1,1,metadata_plus_simple_text,SVM
+Swordfish,1,1,metadata_plus_simple_text,SVM
+Baby Geniuses,0,0,metadata_plus_simple_text,SVM
+Flubber,1,1,metadata_plus_simple_text,SVM
+Star Trek: First Contact,1,1,metadata_plus_simple_text,SVM
+Red Lights,0,0,metadata_plus_simple_text,SVM
+The Blood of Heroes,0,0,metadata_plus_simple_text,SVM
+The Lone Ranger,1,1,metadata_plus_simple_text,SVM
+Higher Ground,0,0,metadata_plus_simple_text,SVM
+Urban Legend,1,0,metadata_plus_simple_text,SVM
+The Greatest Show on Earth,0,0,metadata_plus_simple_text,SVM
+Gandhi,1,1,metadata_plus_simple_text,SVM
+The Karate Kid,1,1,metadata_plus_simple_text,SVM
+Drag Me to Hell,1,1,metadata_plus_simple_text,SVM
+Sleepers,1,1,metadata_plus_simple_text,SVM
+Like Crazy,0,0,metadata_plus_simple_text,SVM
+Four Weddings and a Funeral,1,0,metadata_plus_simple_text,SVM
+From Justin to Kelly,0,0,metadata_plus_simple_text,SVM
+The Object of My Affection,0,0,metadata_plus_simple_text,SVM
+The Box,0,0,metadata_plus_simple_text,SVM
+Flags of Our Fathers,1,1,metadata_plus_simple_text,SVM
+Charlie St. Cloud,0,1,metadata_plus_simple_text,SVM
+Hard to Be a God,0,0,metadata_plus_simple_text,SVM
+She Wore a Yellow Ribbon,0,0,metadata_plus_simple_text,SVM
+The Act of Killing,0,0,metadata_plus_simple_text,SVM
+The Orphanage,0,1,metadata_plus_simple_text,SVM
+Roadside Romeo,0,0,metadata_plus_simple_text,SVM
+Away We Go,0,0,metadata_plus_simple_text,SVM
+The Amazing Spider-Man,1,1,metadata_plus_simple_text,SVM
+Mr. Nice Guy,0,0,metadata_plus_simple_text,SVM
+The Dark Knight,1,1,metadata_plus_simple_text,SVM
+The Virginity Hit,0,0,metadata_plus_simple_text,SVM
+Dangerous Liaisons,0,0,metadata_plus_simple_text,SVM
+Modern Times,0,0,metadata_plus_simple_text,SVM
+Paul Blart: Mall Cop,1,1,metadata_plus_simple_text,SVM
+Herbie Fully Loaded,1,1,metadata_plus_simple_text,SVM
+Silver Linings Playbook,1,1,metadata_plus_simple_text,SVM
+An Education,0,0,metadata_plus_simple_text,SVM
+The Secret Life of Walter Mitty,1,1,metadata_plus_simple_text,SVM
+The Golden Compass,1,1,metadata_plus_simple_text,SVM
+Hot Fuzz,1,1,metadata_plus_simple_text,SVM
+Gangs of New York,1,1,metadata_plus_simple_text,SVM
+We Are Your Friends,0,0,metadata_plus_simple_text,SVM
+Snake Eyes,1,1,metadata_plus_simple_text,SVM
+Harry Brown,0,0,metadata_plus_simple_text,SVM
+Precious,0,0,metadata_plus_simple_text,SVM
+Finding Neverland,1,1,metadata_plus_simple_text,SVM
+Max,0,0,metadata_plus_simple_text,SVM
+Bolt,1,1,metadata_plus_simple_text,SVM
+Domestic Disturbance,1,0,metadata_plus_simple_text,SVM
+Apocalypse Now,1,1,metadata_plus_simple_text,SVM
+The Polar Express,1,1,metadata_plus_simple_text,SVM
+The Fifth Element,1,1,metadata_plus_simple_text,SVM
+The Flowers of War,1,0,metadata_plus_simple_text,SVM
+Fish Tank,0,0,metadata_plus_simple_text,SVM
+Step Brothers,1,1,metadata_plus_simple_text,SVM
+Aloha,0,1,metadata_plus_simple_text,SVM
+Ice Age: The Meltdown,1,1,metadata_plus_simple_text,SVM
+Snow Flower and the Secret Fan,0,0,metadata_plus_simple_text,SVM
+Hanna,1,1,metadata_plus_simple_text,SVM
+Little White Lies,0,0,metadata_plus_simple_text,SVM
+Zero Effect,0,0,metadata_plus_simple_text,SVM
+Top Hat,0,0,metadata_plus_simple_text,SVM
+Office Space,0,1,metadata_plus_simple_text,SVM
+Becoming Jane,0,0,metadata_plus_simple_text,SVM
+Velvet Goldmine,0,0,metadata_plus_simple_text,SVM
+Harry Potter and the Chamber of Secrets,1,1,metadata_plus_simple_text,SVM
+Robot & Frank,0,0,metadata_plus_simple_text,SVM
+Basic Instinct 2,0,1,metadata_plus_simple_text,SVM
+Over the Hedge,1,1,metadata_plus_simple_text,SVM
+The Sixth Sense,1,1,metadata_plus_simple_text,SVM
+Catch-22,0,0,metadata_plus_simple_text,SVM
+Be Cool,1,1,metadata_plus_simple_text,SVM
+"The Beast from 20,000 Fathoms",0,0,metadata_plus_simple_text,SVM
+The Core,1,1,metadata_plus_simple_text,SVM
+By the Sea,0,0,metadata_plus_simple_text,SVM
+The Crazies,1,1,metadata_plus_simple_text,SVM
+Without a Paddle,1,0,metadata_plus_simple_text,SVM
+Crazy/Beautiful,0,0,metadata_plus_simple_text,SVM
+Ong Bak 2,0,0,metadata_plus_simple_text,SVM
+Star Wars: Episode III - Revenge of the Sith,1,1,metadata_plus_simple_text,SVM
+How the Grinch Stole Christmas,1,1,metadata_plus_simple_text,SVM
+The Howling,0,0,metadata_plus_simple_text,SVM
+Pink Flamingos,0,0,metadata_plus_simple_text,SVM
+Never Let Me Go,0,0,metadata_plus_simple_text,SVM
+The Counselor,1,0,metadata_plus_simple_text,SVM
+Hearts in Atlantis,0,0,metadata_plus_simple_text,SVM
+The Midnight Meat Train,0,0,metadata_plus_simple_text,SVM
+Tangled,1,1,metadata_plus_simple_text,SVM
+Fortress,0,0,metadata_plus_simple_text,SVM
+Cinderella,1,1,metadata_plus_simple_text,SVM
+Elizabeth,1,0,metadata_plus_simple_text,SVM
+Catch Me If You Can,1,1,metadata_plus_simple_text,SVM
+Scream 2,1,1,metadata_plus_simple_text,SVM
+Twilight,1,1,metadata_plus_simple_text,SVM
+Cape Fear,1,1,metadata_plus_simple_text,SVM
+The Amazing Spider-Man 2,1,1,metadata_plus_simple_text,SVM
+Getaway,0,0,metadata_plus_simple_text,SVM
+Finding Forrester,1,1,metadata_plus_simple_text,SVM
+The Gambler,0,1,metadata_plus_simple_text,SVM
+Cloud Atlas,1,1,metadata_plus_simple_text,SVM
+Scary Movie 2,1,1,metadata_plus_simple_text,SVM
+The Transporter Refueled,1,1,metadata_plus_simple_text,SVM
+Brokedown Palace,0,0,metadata_plus_simple_text,SVM
+Subway,0,0,metadata_plus_simple_text,SVM
+Network,0,0,metadata_plus_simple_text,SVM
+Very Bad Things,0,0,metadata_plus_simple_text,SVM
+The Eye,1,0,metadata_plus_simple_text,SVM
+Hart's War,0,1,metadata_plus_simple_text,SVM
+Anywhere But Here,0,0,metadata_plus_simple_text,SVM
+Terminator 3: Rise of the Machines,1,1,metadata_plus_simple_text,SVM
+The Rainmaker,0,1,metadata_plus_simple_text,SVM
+The Ice Storm,0,0,metadata_plus_simple_text,SVM
+The Break-Up,1,1,metadata_plus_simple_text,SVM
+Grosse Pointe Blank,0,1,metadata_plus_simple_text,SVM
+Eagle Eye,1,1,metadata_plus_simple_text,SVM
+Brooklyn,1,1,metadata_plus_simple_text,SVM
+Hotel for Dogs,1,1,metadata_plus_simple_text,SVM
+1408,1,1,metadata_plus_simple_text,SVM
+Repo! The Genetic Opera,0,0,metadata_plus_simple_text,SVM
+Clockstoppers,0,0,metadata_plus_simple_text,SVM
+The Young Messiah,0,0,metadata_plus_simple_text,SVM
+The Ghost and the Darkness,1,0,metadata_plus_simple_text,SVM
+Show Boat,0,0,metadata_plus_simple_text,SVM
+Diary of a Wimpy Kid: Rodrick Rules,1,0,metadata_plus_simple_text,SVM
+Pet Sematary,1,0,metadata_plus_simple_text,SVM
+Valkyrie,1,1,metadata_plus_simple_text,SVM
+The Holiday,1,1,metadata_plus_simple_text,SVM
+25th Hour,0,1,metadata_plus_simple_text,SVM
+Ace Ventura: When Nature Calls,1,1,metadata_plus_simple_text,SVM
+Sea Rex 3D: Journey to a Prehistoric World,0,0,metadata_plus_simple_text,SVM
+The Little Vampire,0,0,metadata_plus_simple_text,SVM
+Asterix at the Olympic Games,1,1,metadata_plus_simple_text,SVM
+Close Encounters of the Third Kind,1,1,metadata_plus_simple_text,SVM
+The Phantom of the Opera,1,1,metadata_plus_simple_text,SVM
+Beyond the Lights,0,0,metadata_plus_simple_text,SVM
+Hud,0,0,metadata_plus_simple_text,SVM
+The Horse Whisperer,1,0,metadata_plus_simple_text,SVM
+The Informant!,0,0,metadata_plus_simple_text,SVM
+Batman Forever,1,1,metadata_plus_simple_text,SVM
+DragonHeart,1,1,metadata_plus_simple_text,SVM
+Killing Zoe,0,0,metadata_plus_simple_text,SVM
+The Perfect Host,0,0,metadata_plus_simple_text,SVM
+The Unborn,1,0,metadata_plus_simple_text,SVM
+The Sweetest Thing,1,1,metadata_plus_simple_text,SVM
+Ghost Rider: Spirit of Vengeance,1,1,metadata_plus_simple_text,SVM
+Fatal Attraction,1,0,metadata_plus_simple_text,SVM
+Baby Boy,0,0,metadata_plus_simple_text,SVM
+1941,0,0,metadata_plus_simple_text,SVM
+Tora! Tora! Tora!,0,0,metadata_plus_simple_text,SVM
+The Mothman Prophecies,1,1,metadata_plus_simple_text,SVM
+Moby Dick,0,0,metadata_plus_simple_text,SVM
+88 Minutes,0,0,metadata_plus_simple_text,SVM
+The Omen,1,0,metadata_plus_simple_text,SVM
+The Ballad of Cable Hogue,0,0,metadata_plus_simple_text,SVM
+Bride of Chucky,0,1,metadata_plus_simple_text,SVM
+Never Back Down,0,0,metadata_plus_simple_text,SVM
+Max Keeble's Big Move,0,0,metadata_plus_simple_text,SVM
+The Hours,0,1,metadata_plus_simple_text,SVM
+Elf,1,1,metadata_plus_simple_text,SVM
+American Psycho,0,1,metadata_plus_simple_text,SVM
+Battleship,1,1,metadata_plus_simple_text,SVM
+Krull,0,0,metadata_plus_simple_text,SVM
+A Sound of Thunder,0,0,metadata_plus_simple_text,SVM
+Super,0,0,metadata_plus_simple_text,SVM
+"First Love, Last Rites",0,0,metadata_plus_simple_text,SVM
+Aliens in the Attic,1,1,metadata_plus_simple_text,SVM
+The Other Woman,1,1,metadata_plus_simple_text,SVM
+The Sitter,0,1,metadata_plus_simple_text,SVM
+The Passion of the Christ,1,1,metadata_plus_simple_text,SVM
+Redacted,0,0,metadata_plus_simple_text,SVM
+Kill Bill: Vol. 2,1,1,metadata_plus_simple_text,SVM
+Quarantine,0,0,metadata_plus_simple_text,SVM
+Insidious,1,0,metadata_plus_simple_text,SVM
+The Perfect Game,0,0,metadata_plus_simple_text,SVM
+Tucker and Dale vs Evil,0,0,metadata_plus_simple_text,SVM
+The Black Stallion,0,0,metadata_plus_simple_text,SVM
+The Order,0,0,metadata_plus_simple_text,SVM
+Hellboy II: The Golden Army,1,1,metadata_plus_simple_text,SVM
+L!fe Happens,0,0,metadata_plus_simple_text,SVM
+Still Alice,0,0,metadata_plus_simple_text,SVM
+Ice Age,1,1,metadata_plus_simple_text,SVM
+Family Plot,0,0,metadata_plus_simple_text,SVM
+47 Ronin,1,1,metadata_plus_simple_text,SVM
+Home Fries,0,0,metadata_plus_simple_text,SVM
+While We're Young,0,0,metadata_plus_simple_text,SVM
+Enough Said,0,0,metadata_plus_simple_text,SVM
+Silent Hill: Revelation 3D,1,1,metadata_plus_simple_text,SVM
+Mama,1,1,metadata_plus_simple_text,SVM
+Schindler's List,1,1,metadata_plus_simple_text,SVM
+Videodrome,0,0,metadata_plus_simple_text,SVM
+Chronicle,1,1,metadata_plus_simple_text,SVM
+Nightcrawler,0,1,metadata_plus_simple_text,SVM
+Go,0,0,metadata_plus_simple_text,SVM
+Dick Tracy,1,1,metadata_plus_simple_text,SVM
+Transformers,1,1,metadata_plus_simple_text,SVM
+Reno 911!: Miami,0,0,metadata_plus_simple_text,SVM
+Black Rain,0,0,metadata_plus_simple_text,SVM
+Spanglish,1,1,metadata_plus_simple_text,SVM
+High School Musical 2,0,1,metadata_plus_simple_text,SVM
+1911,0,0,metadata_plus_simple_text,SVM
+Hostel,1,0,metadata_plus_simple_text,SVM
+Bringing Down the House,1,0,metadata_plus_simple_text,SVM
+Coach Carter,1,0,metadata_plus_simple_text,SVM
+Basquiat,0,0,metadata_plus_simple_text,SVM
+Safe House,1,1,metadata_plus_simple_text,SVM
+Where the Wild Things Are,1,1,metadata_plus_simple_text,SVM
+What Lies Beneath,1,1,metadata_plus_simple_text,SVM
+Friday the 13th: The Final Chapter,0,0,metadata_plus_simple_text,SVM
+A Bug's Life,1,1,metadata_plus_simple_text,SVM
+Johnny English,1,1,metadata_plus_simple_text,SVM
+Underworld,1,1,metadata_plus_simple_text,SVM
+The Purge: Anarchy,1,1,metadata_plus_simple_text,SVM
+The Shawshank Redemption,0,1,metadata_plus_simple_text,SVM
+Nine 1/2 Weeks,0,0,metadata_plus_simple_text,SVM
+Up in the Air,1,1,metadata_plus_simple_text,SVM
+The Assassin,0,0,metadata_plus_simple_text,SVM
+The Back-Up Plan,1,1,metadata_plus_simple_text,SVM
+Armored,0,0,metadata_plus_simple_text,SVM
+Les Misérables,1,1,metadata_plus_simple_text,SVM
+A Nightmare on Elm Street Part 2: Freddy's Revenge,0,0,metadata_plus_simple_text,SVM
+Catch a Fire,0,0,metadata_plus_simple_text,SVM
+The Mummy: Tomb of the Dragon Emperor,1,1,metadata_plus_simple_text,SVM
+Blade: Trinity,1,1,metadata_plus_simple_text,SVM
+The Wash,0,0,metadata_plus_simple_text,SVM
+Race to Witch Mountain,1,1,metadata_plus_simple_text,SVM
+In the Heart of the Sea,1,1,metadata_plus_simple_text,SVM
+The Snow Queen,0,0,metadata_plus_simple_text,SVM
+RED,1,1,metadata_plus_simple_text,SVM
+Couples Retreat,1,1,metadata_plus_simple_text,SVM
+The Divide,0,0,metadata_plus_simple_text,SVM
+Escape from Planet Earth,1,1,metadata_plus_simple_text,SVM
+Sex Tape,1,1,metadata_plus_simple_text,SVM
+Righteous Kill,1,0,metadata_plus_simple_text,SVM
+Kids,0,0,metadata_plus_simple_text,SVM
+May,0,0,metadata_plus_simple_text,SVM
+Road Trip,1,0,metadata_plus_simple_text,SVM
+Four Brothers,1,1,metadata_plus_simple_text,SVM
+Australia,0,1,metadata_plus_simple_text,SVM
+House of Flying Daggers,1,1,metadata_plus_simple_text,SVM
+Only God Forgives,0,0,metadata_plus_simple_text,SVM
+Neighbors 2: Sorority Rising,1,1,metadata_plus_simple_text,SVM
+The Incredible Burt Wonderstone,0,1,metadata_plus_simple_text,SVM
+Salt,1,1,metadata_plus_simple_text,SVM
+Public Enemies,1,1,metadata_plus_simple_text,SVM
+Spy Kids: All the Time in the World,1,0,metadata_plus_simple_text,SVM
+Howards End,0,0,metadata_plus_simple_text,SVM
+The Legend of Hercules,1,1,metadata_plus_simple_text,SVM
+Bruce Almighty,1,1,metadata_plus_simple_text,SVM
+"The Good, the Bad and the Ugly",0,1,metadata_plus_simple_text,SVM
+The Boondock Saints II: All Saints Day,0,0,metadata_plus_simple_text,SVM
+Charly,0,0,metadata_plus_simple_text,SVM
+Sherrybaby,0,0,metadata_plus_simple_text,SVM
+Lost in Translation,1,1,metadata_plus_simple_text,SVM
+Batman Begins,1,1,metadata_plus_simple_text,SVM
+Harry Potter and the Philosopher's Stone,1,1,metadata_plus_simple_text,SVM
+The Final Destination,1,1,metadata_plus_simple_text,SVM
+Diary of the Dead,0,0,metadata_plus_simple_text,SVM
+Basic,0,0,metadata_plus_simple_text,SVM
+Human Traffic,0,0,metadata_plus_simple_text,SVM
+Absolute Power,0,1,metadata_plus_simple_text,SVM
+The Deep End of the Ocean,0,0,metadata_plus_simple_text,SVM
+Battle for the Planet of the Apes,0,0,metadata_plus_simple_text,SVM
+Pete's Dragon,1,1,metadata_plus_simple_text,SVM
+The Crocodile Hunter: Collision Course,0,0,metadata_plus_simple_text,SVM
+15 Minutes,1,1,metadata_plus_simple_text,SVM
+Excessive Force,0,0,metadata_plus_simple_text,SVM
+The Last House on the Left,0,0,metadata_plus_simple_text,SVM
+"An Alan Smithee Film: Burn, Hollywood, Burn",0,0,metadata_plus_simple_text,SVM
+Dances with Wolves,1,1,metadata_plus_simple_text,SVM
+Braveheart,1,1,metadata_plus_simple_text,SVM
+8 Mile,1,1,metadata_plus_simple_text,SVM
+Gremlins 2: The New Batch,0,1,metadata_plus_simple_text,SVM
+My Week with Marilyn,0,0,metadata_plus_simple_text,SVM
+Down in the Valley,0,0,metadata_plus_simple_text,SVM
+The Pacifier,1,1,metadata_plus_simple_text,SVM
+Sicko,0,0,metadata_plus_simple_text,SVM
+A Cinderella Story,1,1,metadata_plus_simple_text,SVM
+Scary Movie 4,1,1,metadata_plus_simple_text,SVM
+Zombieland,1,1,metadata_plus_simple_text,SVM
+Antitrust,0,0,metadata_plus_simple_text,SVM
+The History Boys,0,0,metadata_plus_simple_text,SVM
+GoodFellas,0,1,metadata_plus_simple_text,SVM
+Event Horizon,0,1,metadata_plus_simple_text,SVM
+Water for Elephants,1,1,metadata_plus_simple_text,SVM
+Hot Pursuit,0,1,metadata_plus_simple_text,SVM
+Here Comes the Boom,1,1,metadata_plus_simple_text,SVM
+Once Upon a Time in the West,0,1,metadata_plus_simple_text,SVM
+Far from Heaven,0,0,metadata_plus_simple_text,SVM
+Beneath the Planet of the Apes,0,0,metadata_plus_simple_text,SVM
+The Color of Money,1,0,metadata_plus_simple_text,SVM
+Nebraska,0,0,metadata_plus_simple_text,SVM
+Boiler Room,0,0,metadata_plus_simple_text,SVM
+Mr. Popper's Penguins,1,1,metadata_plus_simple_text,SVM
+The Hurt Locker,0,1,metadata_plus_simple_text,SVM
+Sausage Party,1,1,metadata_plus_simple_text,SVM
+Morning Glory,1,0,metadata_plus_simple_text,SVM
+Wish I Was Here,0,0,metadata_plus_simple_text,SVM
+How to Train Your Dragon,1,1,metadata_plus_simple_text,SVM
+Stay Alive,0,0,metadata_plus_simple_text,SVM
+The Gift,1,0,metadata_plus_simple_text,SVM
+The Peanuts Movie,1,1,metadata_plus_simple_text,SVM
+Oceans,0,0,metadata_plus_simple_text,SVM
+Unforgiven,1,1,metadata_plus_simple_text,SVM
+And So It Goes,0,0,metadata_plus_simple_text,SVM
+The Grey,1,1,metadata_plus_simple_text,SVM
+"Lock, Stock and Two Smoking Barrels",0,0,metadata_plus_simple_text,SVM
+Tears of the Sun,1,1,metadata_plus_simple_text,SVM
+The Class,0,0,metadata_plus_simple_text,SVM
+The Man Who Knew Too Little,0,0,metadata_plus_simple_text,SVM
+Thirteen,0,0,metadata_plus_simple_text,SVM
+Divergent,1,1,metadata_plus_simple_text,SVM
+No Good Deed,1,0,metadata_plus_simple_text,SVM
+The Bourne Legacy,1,1,metadata_plus_simple_text,SVM
+Mongol: The Rise of Genghis Khan,0,0,metadata_plus_simple_text,SVM
+"Hail, Caesar!",1,1,metadata_plus_simple_text,SVM
+A Most Violent Year,0,0,metadata_plus_simple_text,SVM
+Epic Movie,1,0,metadata_plus_simple_text,SVM
+The Hangover,1,1,metadata_plus_simple_text,SVM
+The Bad News Bears,0,0,metadata_plus_simple_text,SVM
+Honey,1,1,metadata_plus_simple_text,SVM
+The Trouble with Harry,0,0,metadata_plus_simple_text,SVM
+The Perez Family,0,0,metadata_plus_simple_text,SVM
+The Exorcist,1,1,metadata_plus_simple_text,SVM
+Head Over Heels,0,0,metadata_plus_simple_text,SVM
+Soldier,0,0,metadata_plus_simple_text,SVM
+27 Dresses,1,1,metadata_plus_simple_text,SVM
+Gracie,0,0,metadata_plus_simple_text,SVM
+Pirates of the Caribbean: At World's End,1,1,metadata_plus_simple_text,SVM
+What's Your Number?,0,1,metadata_plus_simple_text,SVM
+Unbreakable,1,1,metadata_plus_simple_text,SVM
+Fiza,0,0,metadata_plus_simple_text,SVM
+Street Kings,1,0,metadata_plus_simple_text,SVM
+Good Kill,0,0,metadata_plus_simple_text,SVM
+RockNRolla,0,0,metadata_plus_simple_text,SVM
+Bloodsport,0,0,metadata_plus_simple_text,SVM
+Your Sister's Sister,0,0,metadata_plus_simple_text,SVM
+How to Lose a Guy in 10 Days,1,1,metadata_plus_simple_text,SVM
+Breakdown,0,0,metadata_plus_simple_text,SVM
+Step Up 3D,1,1,metadata_plus_simple_text,SVM
+Welcome to Mooseport,0,0,metadata_plus_simple_text,SVM
+About Time,1,1,metadata_plus_simple_text,SVM
+Firewall,1,0,metadata_plus_simple_text,SVM
+Highlander: Endgame,0,0,metadata_plus_simple_text,SVM
+Into the Storm,1,1,metadata_plus_simple_text,SVM
+It's Complicated,1,1,metadata_plus_simple_text,SVM
+Grindhouse,0,1,metadata_plus_simple_text,SVM
+The Walk,1,1,metadata_plus_simple_text,SVM
+Rock of Ages,1,1,metadata_plus_simple_text,SVM
+Halloween 5: The Revenge of Michael Myers,0,0,metadata_plus_simple_text,SVM
+The Pirates! In an Adventure with Scientists!,1,1,metadata_plus_simple_text,SVM
+Hobo with a Shotgun,0,0,metadata_plus_simple_text,SVM
+True Lies,1,1,metadata_plus_simple_text,SVM
+The To Do List,0,0,metadata_plus_simple_text,SVM
+GoldenEye,1,1,metadata_plus_simple_text,SVM
+Mirrormask,0,0,metadata_plus_simple_text,SVM
+The Jacket,0,1,metadata_plus_simple_text,SVM
+Runner Runner,1,0,metadata_plus_simple_text,SVM
+"Good Night, and Good Luck.",1,0,metadata_plus_simple_text,SVM
+D-Tox,0,0,metadata_plus_simple_text,SVM
+Sex Drive,0,0,metadata_plus_simple_text,SVM
+Journey from the Fall,0,0,metadata_plus_simple_text,SVM
+The Blair Witch Project,1,0,metadata_plus_simple_text,SVM
+Friday the 13th: A New Beginning,0,0,metadata_plus_simple_text,SVM
+Knockaround Guys,0,0,metadata_plus_simple_text,SVM
+Son of God,1,0,metadata_plus_simple_text,SVM
+Gangster Squad,1,1,metadata_plus_simple_text,SVM
+Jeepers Creepers,1,1,metadata_plus_simple_text,SVM
+Jason X,0,0,metadata_plus_simple_text,SVM
+The Three Musketeers,1,1,metadata_plus_simple_text,SVM
+Mallrats,0,0,metadata_plus_simple_text,SVM
+Flipped,0,0,metadata_plus_simple_text,SVM
+Brother,0,0,metadata_plus_simple_text,SVM
+New Nightmare,0,0,metadata_plus_simple_text,SVM
+Spaced Invaders,0,0,metadata_plus_simple_text,SVM
+Lucy,1,1,metadata_plus_simple_text,SVM
+Beerfest,0,0,metadata_plus_simple_text,SVM
+Death at a Funeral,0,0,metadata_plus_simple_text,SVM
+The Witch,0,0,metadata_plus_simple_text,SVM
+Naturally Native,0,0,metadata_plus_simple_text,SVM
+Æon Flux,1,1,metadata_plus_simple_text,SVM
+Ladyhawke,0,1,metadata_plus_simple_text,SVM
+The Impossible,1,1,metadata_plus_simple_text,SVM
+She Done Him Wrong,0,0,metadata_plus_simple_text,SVM
+The Hunchback of Notre Dame,1,1,metadata_plus_simple_text,SVM
+Man of the Year,0,0,metadata_plus_simple_text,SVM
+Highlander,0,1,metadata_plus_simple_text,SVM
+Live and Let Die,1,1,metadata_plus_simple_text,SVM
+Monsters University,1,1,metadata_plus_simple_text,SVM
+Six-String Samurai,0,0,metadata_plus_simple_text,SVM
+Dream House,0,0,metadata_plus_simple_text,SVM
+Birdman,1,1,metadata_plus_simple_text,SVM
+Porky's,1,0,metadata_plus_simple_text,SVM
+The Hunger Games: Mockingjay - Part 2,1,1,metadata_plus_simple_text,SVM
+Epic,1,1,metadata_plus_simple_text,SVM
+Unfinished Business,0,0,metadata_plus_simple_text,SVM
+Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,0,0,metadata_plus_simple_text,SVM
+Stormbreaker,0,0,metadata_plus_simple_text,SVM
+Awake,0,1,metadata_plus_simple_text,SVM
+Drive Angry,0,1,metadata_plus_simple_text,SVM
+A Beautiful Mind,1,1,metadata_plus_simple_text,SVM
+Shadow Conspiracy,0,0,metadata_plus_simple_text,SVM
+Flirting with Disaster,0,0,metadata_plus_simple_text,SVM
+Against the Ropes,0,0,metadata_plus_simple_text,SVM
+Unleashed,0,1,metadata_plus_simple_text,SVM
+Center Stage,0,0,metadata_plus_simple_text,SVM
+A Walk to Remember,0,0,metadata_plus_simple_text,SVM
+Jersey Girl,0,1,metadata_plus_simple_text,SVM
+Sahara,1,1,metadata_plus_simple_text,SVM
+Casablanca,0,0,metadata_plus_simple_text,SVM
+It's All Gone Pete Tong,0,0,metadata_plus_simple_text,SVM
+Mean Girls,1,1,metadata_plus_simple_text,SVM
+Rio 2,1,1,metadata_plus_simple_text,SVM
+Dogtooth,0,0,metadata_plus_simple_text,SVM
+Two Brothers,1,0,metadata_plus_simple_text,SVM
+The Thief and the Cobbler,0,0,metadata_plus_simple_text,SVM
+The Descendants,1,1,metadata_plus_simple_text,SVM
+Play It to the Bone,0,0,metadata_plus_simple_text,SVM
+Pan's Labyrinth,1,1,metadata_plus_simple_text,SVM
+Friday the 13th Part VI: Jason Lives,0,0,metadata_plus_simple_text,SVM
+Harry Potter and the Half-Blood Prince,1,1,metadata_plus_simple_text,SVM
+Tupac: Resurrection,0,0,metadata_plus_simple_text,SVM
+The Wrestler,0,1,metadata_plus_simple_text,SVM
+X-Men Origins: Wolverine,1,1,metadata_plus_simple_text,SVM
+Babe: Pig in the City,1,1,metadata_plus_simple_text,SVM
+Murderball,0,0,metadata_plus_simple_text,SVM
+Joy Ride,0,0,metadata_plus_simple_text,SVM
+Mad Max 2: The Road Warrior,0,0,metadata_plus_simple_text,SVM
+3000 Miles to Graceland,0,1,metadata_plus_simple_text,SVM
+The Untouchables,1,1,metadata_plus_simple_text,SVM
+Cold Mountain,1,1,metadata_plus_simple_text,SVM
+The Kite Runner,1,0,metadata_plus_simple_text,SVM
+The Game Plan,1,1,metadata_plus_simple_text,SVM
+The Haunted Mansion,1,1,metadata_plus_simple_text,SVM
+Strange Wilderness,0,0,metadata_plus_simple_text,SVM
+The Flintstones in Viva Rock Vegas,1,0,metadata_plus_simple_text,SVM
+The Last Emperor,0,0,metadata_plus_simple_text,SVM
+Home on the Range,1,1,metadata_plus_simple_text,SVM
+Four Rooms,0,1,metadata_plus_simple_text,SVM
+A Nightmare on Elm Street 5: The Dream Child,0,0,metadata_plus_simple_text,SVM
+Ghost,1,1,metadata_plus_simple_text,SVM
+Freaky Friday,1,1,metadata_plus_simple_text,SVM
+Transporter 2,1,1,metadata_plus_simple_text,SVM
+The Road,0,1,metadata_plus_simple_text,SVM
+Austin Powers: The Spy Who Shagged Me,1,1,metadata_plus_simple_text,SVM
+The Lovely Bones,1,1,metadata_plus_simple_text,SVM
+Seven Samurai,0,0,metadata_plus_simple_text,SVM
+Big Eyes,0,1,metadata_plus_simple_text,SVM
+The Mechanic,0,1,metadata_plus_simple_text,SVM
+Mission: Impossible - Ghost Protocol,1,1,metadata_plus_simple_text,SVM
+Eden Lake,0,0,metadata_plus_simple_text,SVM
+The Wizard of Oz,0,0,metadata_plus_simple_text,SVM
+Rocky,1,0,metadata_plus_simple_text,SVM
+16 Blocks,1,1,metadata_plus_simple_text,SVM
+Prometheus,1,1,metadata_plus_simple_text,SVM
+The Visit,1,0,metadata_plus_simple_text,SVM
+Whip It,0,0,metadata_plus_simple_text,SVM
+Oliver!,0,0,metadata_plus_simple_text,SVM
+Troy,1,1,metadata_plus_simple_text,SVM
+Brigham City,0,0,metadata_plus_simple_text,SVM
+My Dog Tulip,0,0,metadata_plus_simple_text,SVM
+The Whole Ten Yards,0,0,metadata_plus_simple_text,SVM
+"Jeff, Who Lives at Home",0,0,metadata_plus_simple_text,SVM
+Surf's Up,1,1,metadata_plus_simple_text,SVM
+Punisher: War Zone,0,1,metadata_plus_simple_text,SVM
+Dead Poets Society,1,1,metadata_plus_simple_text,SVM
+The Big Year,0,0,metadata_plus_simple_text,SVM
+March of the Penguins,1,0,metadata_plus_simple_text,SVM
+Riddick,1,1,metadata_plus_simple_text,SVM
+Cars,1,1,metadata_plus_simple_text,SVM
+Street Fighter: The Legend of Chun-Li,0,0,metadata_plus_simple_text,SVM
+Scrooged,1,1,metadata_plus_simple_text,SVM
+The Muppet Christmas Carol,0,0,metadata_plus_simple_text,SVM
+The Lake House,1,1,metadata_plus_simple_text,SVM
+Eraserhead,0,0,metadata_plus_simple_text,SVM
+Cirque du Freak: The Vampire's Assistant,0,0,metadata_plus_simple_text,SVM
+Y Tu Mamá También,0,0,metadata_plus_simple_text,SVM
+Cradle 2 the Grave,1,0,metadata_plus_simple_text,SVM
+National Lampoon’s Van Wilder,0,0,metadata_plus_simple_text,SVM
+Reds,0,0,metadata_plus_simple_text,SVM
+Contraband,1,0,metadata_plus_simple_text,SVM
+Not Another Teen Movie,1,1,metadata_plus_simple_text,SVM
+Dear John,1,1,metadata_plus_simple_text,SVM
+The Royal Tenenbaums,1,1,metadata_plus_simple_text,SVM
+Argo,1,1,metadata_plus_simple_text,SVM
+Three Kings,1,1,metadata_plus_simple_text,SVM
+The Quiet,0,0,metadata_plus_simple_text,SVM
+Mao's Last Dancer,0,0,metadata_plus_simple_text,SVM
+Madea's Family Reunion,1,0,metadata_plus_simple_text,SVM
+Taxi to the Dark Side,0,0,metadata_plus_simple_text,SVM
+Big Miracle,0,0,metadata_plus_simple_text,SVM
+Rise of the Guardians,1,1,metadata_plus_simple_text,SVM
+Die Hard 2,1,1,metadata_plus_simple_text,SVM
+Our Idiot Brother,0,0,metadata_plus_simple_text,SVM
+The Edge,0,0,metadata_plus_simple_text,SVM
+Four Christmases,1,1,metadata_plus_simple_text,SVM
+Butch Cassidy and the Sundance Kid,1,0,metadata_plus_simple_text,SVM
+Ghost Ship,1,1,metadata_plus_simple_text,SVM
+Little Man,1,1,metadata_plus_simple_text,SVM
+Paparazzi,0,0,metadata_plus_simple_text,SVM
+Underworld: Rise of the Lycans,1,1,metadata_plus_simple_text,SVM
+Ocean's Thirteen,1,1,metadata_plus_simple_text,SVM
+Prom Night,0,0,metadata_plus_simple_text,SVM
+L.A. Confidential,1,1,metadata_plus_simple_text,SVM
+Saw V,1,1,metadata_plus_simple_text,SVM
+Dirty Grandpa,1,1,metadata_plus_simple_text,SVM
+Space Pirate Captain Harlock,0,0,metadata_plus_simple_text,SVM
+Love Actually,1,1,metadata_plus_simple_text,SVM

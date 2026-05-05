@@ -1,0 +1,2 @@
+label_definition,n_samples,positive_rate,accuracy,precision,recall,f1
+top 25% vs bottom 25%,1688,0.5,0.9585798816568047,0.9640718562874252,0.9526627218934911,0.9583333333333334

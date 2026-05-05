@@ -1,0 +1,677 @@
+title,y_true,y_pred,feature_group,model
+Super Troopers,0,0,numerical_only,Logistic Regression
+Our Family Wedding,0,0,numerical_only,Logistic Regression
+Happily N'Ever After,0,0,numerical_only,Logistic Regression
+The Patriot,1,1,numerical_only,Logistic Regression
+Jason Goes to Hell: The Final Friday,0,0,numerical_only,Logistic Regression
+Demonic,0,0,numerical_only,Logistic Regression
+Friends with Money,0,0,numerical_only,Logistic Regression
+Eyes Wide Shut,1,1,numerical_only,Logistic Regression
+Recess: School's Out,0,0,numerical_only,Logistic Regression
+Muppets from Space,0,0,numerical_only,Logistic Regression
+Knight and Day,1,1,numerical_only,Logistic Regression
+Run Lola Run,0,0,numerical_only,Logistic Regression
+Flash Gordon,0,1,numerical_only,Logistic Regression
+Girl with a Pearl Earring,0,1,numerical_only,Logistic Regression
+City of Angels,1,1,numerical_only,Logistic Regression
+Kill the Messenger,0,0,numerical_only,Logistic Regression
+Rat Race,1,1,numerical_only,Logistic Regression
+We Were Soldiers,1,1,numerical_only,Logistic Regression
+Osmosis Jones,0,1,numerical_only,Logistic Regression
+The Village,1,1,numerical_only,Logistic Regression
+Safe Haven,1,1,numerical_only,Logistic Regression
+Diary of a Wimpy Kid,1,0,numerical_only,Logistic Regression
+Deuce Bigalow: Male Gigolo,1,0,numerical_only,Logistic Regression
+Shrek the Third,1,1,numerical_only,Logistic Regression
+Daddy's Home,1,1,numerical_only,Logistic Regression
+Revolutionary Road,1,1,numerical_only,Logistic Regression
+The Muppets,1,1,numerical_only,Logistic Regression
+Young Frankenstein,1,0,numerical_only,Logistic Regression
+K-19: The Widowmaker,0,1,numerical_only,Logistic Regression
+Runaway Bride,1,1,numerical_only,Logistic Regression
+The Last Exorcism Part II,0,0,numerical_only,Logistic Regression
+Midnight Run,0,1,numerical_only,Logistic Regression
+Chasing Amy,0,0,numerical_only,Logistic Regression
+Jersey Boys,1,0,numerical_only,Logistic Regression
+Superbabies: Baby Geniuses 2,0,0,numerical_only,Logistic Regression
+The Charge of the Light Brigade,0,0,numerical_only,Logistic Regression
+Donovan's Reef,0,0,numerical_only,Logistic Regression
+After.Life,0,0,numerical_only,Logistic Regression
+Detroit Rock City,0,0,numerical_only,Logistic Regression
+V for Vendetta,1,1,numerical_only,Logistic Regression
+House on Haunted Hill,0,0,numerical_only,Logistic Regression
+White Squall,0,0,numerical_only,Logistic Regression
+No Strings Attached,1,1,numerical_only,Logistic Regression
+Jaws,1,1,numerical_only,Logistic Regression
+The Diving Bell and the Butterfly,0,0,numerical_only,Logistic Regression
+Sleep Dealer,0,0,numerical_only,Logistic Regression
+Crocodile Dundee,1,0,numerical_only,Logistic Regression
+I Am Legend,1,1,numerical_only,Logistic Regression
+Bangkok Dangerous,0,1,numerical_only,Logistic Regression
+The Best Years of Our Lives,0,0,numerical_only,Logistic Regression
+Romeo + Juliet,1,1,numerical_only,Logistic Regression
+Dazed and Confused,0,0,numerical_only,Logistic Regression
+The Rage: Carrie 2,0,0,numerical_only,Logistic Regression
+Silent House,0,0,numerical_only,Logistic Regression
+The Long Riders,0,0,numerical_only,Logistic Regression
+Brokeback Mountain,1,1,numerical_only,Logistic Regression
+Get Him to the Greek,1,1,numerical_only,Logistic Regression
+Just Married,1,0,numerical_only,Logistic Regression
+Session 9,0,0,numerical_only,Logistic Regression
+Lockout,0,1,numerical_only,Logistic Regression
+Rock Star,0,0,numerical_only,Logistic Regression
+The Matador,0,0,numerical_only,Logistic Regression
+Gods of Egypt,1,1,numerical_only,Logistic Regression
+42,1,1,numerical_only,Logistic Regression
+Annie,1,1,numerical_only,Logistic Regression
+The Dukes of Hazzard,1,1,numerical_only,Logistic Regression
+Raising Victor Vargas,0,0,numerical_only,Logistic Regression
+Out of Africa,1,1,numerical_only,Logistic Regression
+Monster-in-Law,1,1,numerical_only,Logistic Regression
+Final Fantasy: The Spirits Within,1,1,numerical_only,Logistic Regression
+Chariots of Fire,1,0,numerical_only,Logistic Regression
+Paranormal Activity,1,0,numerical_only,Logistic Regression
+Dark Shadows,1,1,numerical_only,Logistic Regression
+Chloe,0,0,numerical_only,Logistic Regression
+Superman Returns,1,1,numerical_only,Logistic Regression
+Friday the 13th Part VII: The New Blood,0,0,numerical_only,Logistic Regression
+The Lion King,1,1,numerical_only,Logistic Regression
+Ray,1,1,numerical_only,Logistic Regression
+The Big Wedding,0,1,numerical_only,Logistic Regression
+The Curious Case of Benjamin Button,1,1,numerical_only,Logistic Regression
+The Expendables 3,1,1,numerical_only,Logistic Regression
+The Town,1,1,numerical_only,Logistic Regression
+Mary Poppins,1,1,numerical_only,Logistic Regression
+The Lives of Others,1,0,numerical_only,Logistic Regression
+Zoolander,1,1,numerical_only,Logistic Regression
+Aloft,0,0,numerical_only,Logistic Regression
+Predators,1,1,numerical_only,Logistic Regression
+Black or White,0,0,numerical_only,Logistic Regression
+Thor: The Dark World,1,1,numerical_only,Logistic Regression
+Freddy's Dead: The Final Nightmare,0,0,numerical_only,Logistic Regression
+Ayurveda: Art of Being,0,0,numerical_only,Logistic Regression
+The Simpsons Movie,1,1,numerical_only,Logistic Regression
+Hook,1,1,numerical_only,Logistic Regression
+Arbitrage,0,0,numerical_only,Logistic Regression
+This Is England,0,0,numerical_only,Logistic Regression
+Hitman,1,1,numerical_only,Logistic Regression
+Self/less,0,1,numerical_only,Logistic Regression
+The Living Daylights,1,1,numerical_only,Logistic Regression
+Driving Miss Daisy,1,0,numerical_only,Logistic Regression
+Jackie Brown,0,1,numerical_only,Logistic Regression
+Opal Dream,0,0,numerical_only,Logistic Regression
+Robin Hood,1,1,numerical_only,Logistic Regression
+Aladdin,1,1,numerical_only,Logistic Regression
+Barbershop,1,0,numerical_only,Logistic Regression
+Atlas Shrugged Part III: Who is John Galt?,0,0,numerical_only,Logistic Regression
+Tomorrowland,1,1,numerical_only,Logistic Regression
+Saving Silverman,0,0,numerical_only,Logistic Regression
+Spider-Man,1,1,numerical_only,Logistic Regression
+The Extra Man,0,0,numerical_only,Logistic Regression
+Open Water,1,0,numerical_only,Logistic Regression
+The Hunt for Red October,1,1,numerical_only,Logistic Regression
+Johnny English Reborn,1,1,numerical_only,Logistic Regression
+Serenity,0,1,numerical_only,Logistic Regression
+Before Midnight,0,0,numerical_only,Logistic Regression
+My Name Is Khan,0,0,numerical_only,Logistic Regression
+Major League,0,0,numerical_only,Logistic Regression
+Chasing Papi,0,0,numerical_only,Logistic Regression
+Inchon,0,0,numerical_only,Logistic Regression
+Song One,0,0,numerical_only,Logistic Regression
+This Means War,1,1,numerical_only,Logistic Regression
+U-571,1,1,numerical_only,Logistic Regression
+The Yellow Handkerchief,0,0,numerical_only,Logistic Regression
+I Am Number Four,1,1,numerical_only,Logistic Regression
+Grudge Match,0,1,numerical_only,Logistic Regression
+The Tree of Life,1,1,numerical_only,Logistic Regression
+Kiss Kiss Bang Bang,0,1,numerical_only,Logistic Regression
+Anaconda,1,1,numerical_only,Logistic Regression
+Stripes,1,0,numerical_only,Logistic Regression
+The Ugly Truth,1,1,numerical_only,Logistic Regression
+Highlander: The Final Dimension,0,0,numerical_only,Logistic Regression
+Charlie and the Chocolate Factory,1,1,numerical_only,Logistic Regression
+Man on Wire,0,0,numerical_only,Logistic Regression
+I Still Know What You Did Last Summer,0,1,numerical_only,Logistic Regression
+Star Trek,1,1,numerical_only,Logistic Regression
+Match Point,1,1,numerical_only,Logistic Regression
+Fever Pitch,0,0,numerical_only,Logistic Regression
+The Net,1,0,numerical_only,Logistic Regression
+Broken Arrow,1,1,numerical_only,Logistic Regression
+Non-Stop,1,1,numerical_only,Logistic Regression
+The Da Vinci Code,1,1,numerical_only,Logistic Regression
+A Haunted House,1,0,numerical_only,Logistic Regression
+Back to the Future Part III,1,1,numerical_only,Logistic Regression
+Deadfall,0,0,numerical_only,Logistic Regression
+"I, Robot",1,1,numerical_only,Logistic Regression
+Sea of Love,1,0,numerical_only,Logistic Regression
+Whatever Works,0,0,numerical_only,Logistic Regression
+Creepshow,0,0,numerical_only,Logistic Regression
+Pitch Perfect 2,1,1,numerical_only,Logistic Regression
+Rush Hour 2,1,1,numerical_only,Logistic Regression
+Fur: An Imaginary Portrait of Diane Arbus,0,0,numerical_only,Logistic Regression
+The Immigrant,0,0,numerical_only,Logistic Regression
+Labor Day,0,0,numerical_only,Logistic Regression
+Notting Hill,1,1,numerical_only,Logistic Regression
+A Bridge Too Far,0,0,numerical_only,Logistic Regression
+No Country for Old Men,1,1,numerical_only,Logistic Regression
+Waitress,0,0,numerical_only,Logistic Regression
+AVP: Alien vs. Predator,1,1,numerical_only,Logistic Regression
+The Campaign,1,1,numerical_only,Logistic Regression
+Red Eye,1,1,numerical_only,Logistic Regression
+The Way of the Gun,0,0,numerical_only,Logistic Regression
+Did You Hear About the Morgans?,1,1,numerical_only,Logistic Regression
+A Home at the End of the World,0,0,numerical_only,Logistic Regression
+Star Trek: The Motion Picture,1,1,numerical_only,Logistic Regression
+The Social Network,1,1,numerical_only,Logistic Regression
+Ghost Rider,1,1,numerical_only,Logistic Regression
+High Plains Drifter,0,0,numerical_only,Logistic Regression
+Enemy at the Gates,1,1,numerical_only,Logistic Regression
+When Harry Met Sally...,1,1,numerical_only,Logistic Regression
+A Few Good Men,1,1,numerical_only,Logistic Regression
+Swordfish,1,1,numerical_only,Logistic Regression
+Baby Geniuses,0,0,numerical_only,Logistic Regression
+Flubber,1,1,numerical_only,Logistic Regression
+Star Trek: First Contact,1,1,numerical_only,Logistic Regression
+Red Lights,0,0,numerical_only,Logistic Regression
+The Blood of Heroes,0,0,numerical_only,Logistic Regression
+The Lone Ranger,1,1,numerical_only,Logistic Regression
+Higher Ground,0,0,numerical_only,Logistic Regression
+Urban Legend,1,0,numerical_only,Logistic Regression
+The Greatest Show on Earth,0,0,numerical_only,Logistic Regression
+Gandhi,1,1,numerical_only,Logistic Regression
+The Karate Kid,1,1,numerical_only,Logistic Regression
+Drag Me to Hell,1,1,numerical_only,Logistic Regression
+Sleepers,1,1,numerical_only,Logistic Regression
+Like Crazy,0,0,numerical_only,Logistic Regression
+Four Weddings and a Funeral,1,0,numerical_only,Logistic Regression
+From Justin to Kelly,0,0,numerical_only,Logistic Regression
+The Object of My Affection,0,0,numerical_only,Logistic Regression
+The Box,0,1,numerical_only,Logistic Regression
+Flags of Our Fathers,1,1,numerical_only,Logistic Regression
+Charlie St. Cloud,0,1,numerical_only,Logistic Regression
+Hard to Be a God,0,0,numerical_only,Logistic Regression
+She Wore a Yellow Ribbon,0,0,numerical_only,Logistic Regression
+The Act of Killing,0,0,numerical_only,Logistic Regression
+The Orphanage,0,1,numerical_only,Logistic Regression
+Roadside Romeo,0,0,numerical_only,Logistic Regression
+Away We Go,0,0,numerical_only,Logistic Regression
+The Amazing Spider-Man,1,1,numerical_only,Logistic Regression
+Mr. Nice Guy,0,0,numerical_only,Logistic Regression
+The Dark Knight,1,1,numerical_only,Logistic Regression
+The Virginity Hit,0,0,numerical_only,Logistic Regression
+Dangerous Liaisons,0,0,numerical_only,Logistic Regression
+Modern Times,0,0,numerical_only,Logistic Regression
+Paul Blart: Mall Cop,1,1,numerical_only,Logistic Regression
+Herbie Fully Loaded,1,1,numerical_only,Logistic Regression
+Silver Linings Playbook,1,1,numerical_only,Logistic Regression
+An Education,0,0,numerical_only,Logistic Regression
+The Secret Life of Walter Mitty,1,1,numerical_only,Logistic Regression
+The Golden Compass,1,1,numerical_only,Logistic Regression
+Hot Fuzz,1,1,numerical_only,Logistic Regression
+Gangs of New York,1,1,numerical_only,Logistic Regression
+We Are Your Friends,0,0,numerical_only,Logistic Regression
+Snake Eyes,1,1,numerical_only,Logistic Regression
+Harry Brown,0,0,numerical_only,Logistic Regression
+Precious,0,0,numerical_only,Logistic Regression
+Finding Neverland,1,1,numerical_only,Logistic Regression
+Max,0,0,numerical_only,Logistic Regression
+Bolt,1,1,numerical_only,Logistic Regression
+Domestic Disturbance,1,0,numerical_only,Logistic Regression
+Apocalypse Now,1,1,numerical_only,Logistic Regression
+The Polar Express,1,1,numerical_only,Logistic Regression
+The Fifth Element,1,1,numerical_only,Logistic Regression
+The Flowers of War,1,1,numerical_only,Logistic Regression
+Fish Tank,0,0,numerical_only,Logistic Regression
+Step Brothers,1,1,numerical_only,Logistic Regression
+Aloha,0,1,numerical_only,Logistic Regression
+Ice Age: The Meltdown,1,1,numerical_only,Logistic Regression
+Snow Flower and the Secret Fan,0,0,numerical_only,Logistic Regression
+Hanna,1,1,numerical_only,Logistic Regression
+Little White Lies,0,0,numerical_only,Logistic Regression
+Zero Effect,0,0,numerical_only,Logistic Regression
+Top Hat,0,0,numerical_only,Logistic Regression
+Office Space,0,1,numerical_only,Logistic Regression
+Becoming Jane,0,0,numerical_only,Logistic Regression
+Velvet Goldmine,0,0,numerical_only,Logistic Regression
+Harry Potter and the Chamber of Secrets,1,1,numerical_only,Logistic Regression
+Robot & Frank,0,0,numerical_only,Logistic Regression
+Basic Instinct 2,0,1,numerical_only,Logistic Regression
+Over the Hedge,1,1,numerical_only,Logistic Regression
+The Sixth Sense,1,1,numerical_only,Logistic Regression
+Catch-22,0,0,numerical_only,Logistic Regression
+Be Cool,1,1,numerical_only,Logistic Regression
+"The Beast from 20,000 Fathoms",0,0,numerical_only,Logistic Regression
+The Core,1,1,numerical_only,Logistic Regression
+By the Sea,0,0,numerical_only,Logistic Regression
+The Crazies,1,1,numerical_only,Logistic Regression
+Without a Paddle,1,0,numerical_only,Logistic Regression
+Crazy/Beautiful,0,0,numerical_only,Logistic Regression
+Ong Bak 2,0,0,numerical_only,Logistic Regression
+Star Wars: Episode III - Revenge of the Sith,1,1,numerical_only,Logistic Regression
+How the Grinch Stole Christmas,1,1,numerical_only,Logistic Regression
+The Howling,0,0,numerical_only,Logistic Regression
+Pink Flamingos,0,0,numerical_only,Logistic Regression
+Never Let Me Go,0,1,numerical_only,Logistic Regression
+The Counselor,1,1,numerical_only,Logistic Regression
+Hearts in Atlantis,0,0,numerical_only,Logistic Regression
+The Midnight Meat Train,0,0,numerical_only,Logistic Regression
+Tangled,1,1,numerical_only,Logistic Regression
+Fortress,0,0,numerical_only,Logistic Regression
+Cinderella,1,1,numerical_only,Logistic Regression
+Elizabeth,1,0,numerical_only,Logistic Regression
+Catch Me If You Can,1,1,numerical_only,Logistic Regression
+Scream 2,1,1,numerical_only,Logistic Regression
+Twilight,1,1,numerical_only,Logistic Regression
+Cape Fear,1,1,numerical_only,Logistic Regression
+The Amazing Spider-Man 2,1,1,numerical_only,Logistic Regression
+Getaway,0,0,numerical_only,Logistic Regression
+Finding Forrester,1,0,numerical_only,Logistic Regression
+The Gambler,0,1,numerical_only,Logistic Regression
+Cloud Atlas,1,1,numerical_only,Logistic Regression
+Scary Movie 2,1,1,numerical_only,Logistic Regression
+The Transporter Refueled,1,1,numerical_only,Logistic Regression
+Brokedown Palace,0,0,numerical_only,Logistic Regression
+Subway,0,0,numerical_only,Logistic Regression
+Network,0,0,numerical_only,Logistic Regression
+Very Bad Things,0,0,numerical_only,Logistic Regression
+The Eye,1,0,numerical_only,Logistic Regression
+Hart's War,0,0,numerical_only,Logistic Regression
+Anywhere But Here,0,0,numerical_only,Logistic Regression
+Terminator 3: Rise of the Machines,1,1,numerical_only,Logistic Regression
+The Rainmaker,0,1,numerical_only,Logistic Regression
+The Ice Storm,0,0,numerical_only,Logistic Regression
+The Break-Up,1,1,numerical_only,Logistic Regression
+Grosse Pointe Blank,0,1,numerical_only,Logistic Regression
+Eagle Eye,1,1,numerical_only,Logistic Regression
+Brooklyn,1,1,numerical_only,Logistic Regression
+Hotel for Dogs,1,0,numerical_only,Logistic Regression
+1408,1,1,numerical_only,Logistic Regression
+Repo! The Genetic Opera,0,0,numerical_only,Logistic Regression
+Clockstoppers,0,0,numerical_only,Logistic Regression
+The Young Messiah,0,0,numerical_only,Logistic Regression
+The Ghost and the Darkness,1,1,numerical_only,Logistic Regression
+Show Boat,0,0,numerical_only,Logistic Regression
+Diary of a Wimpy Kid: Rodrick Rules,1,0,numerical_only,Logistic Regression
+Pet Sematary,1,0,numerical_only,Logistic Regression
+Valkyrie,1,1,numerical_only,Logistic Regression
+The Holiday,1,1,numerical_only,Logistic Regression
+25th Hour,0,1,numerical_only,Logistic Regression
+Ace Ventura: When Nature Calls,1,1,numerical_only,Logistic Regression
+Sea Rex 3D: Journey to a Prehistoric World,0,0,numerical_only,Logistic Regression
+The Little Vampire,0,0,numerical_only,Logistic Regression
+Asterix at the Olympic Games,1,1,numerical_only,Logistic Regression
+Close Encounters of the Third Kind,1,1,numerical_only,Logistic Regression
+The Phantom of the Opera,1,1,numerical_only,Logistic Regression
+Beyond the Lights,0,0,numerical_only,Logistic Regression
+Hud,0,0,numerical_only,Logistic Regression
+The Horse Whisperer,1,1,numerical_only,Logistic Regression
+The Informant!,0,1,numerical_only,Logistic Regression
+Batman Forever,1,1,numerical_only,Logistic Regression
+DragonHeart,1,1,numerical_only,Logistic Regression
+Killing Zoe,0,0,numerical_only,Logistic Regression
+The Perfect Host,0,0,numerical_only,Logistic Regression
+The Unborn,1,0,numerical_only,Logistic Regression
+The Sweetest Thing,1,1,numerical_only,Logistic Regression
+Ghost Rider: Spirit of Vengeance,1,1,numerical_only,Logistic Regression
+Fatal Attraction,1,0,numerical_only,Logistic Regression
+Baby Boy,0,0,numerical_only,Logistic Regression
+1941,0,0,numerical_only,Logistic Regression
+Tora! Tora! Tora!,0,0,numerical_only,Logistic Regression
+The Mothman Prophecies,1,0,numerical_only,Logistic Regression
+Moby Dick,0,0,numerical_only,Logistic Regression
+88 Minutes,0,0,numerical_only,Logistic Regression
+The Omen,1,0,numerical_only,Logistic Regression
+The Ballad of Cable Hogue,0,0,numerical_only,Logistic Regression
+Bride of Chucky,0,0,numerical_only,Logistic Regression
+Never Back Down,0,1,numerical_only,Logistic Regression
+Max Keeble's Big Move,0,0,numerical_only,Logistic Regression
+The Hours,0,1,numerical_only,Logistic Regression
+Elf,1,1,numerical_only,Logistic Regression
+American Psycho,0,1,numerical_only,Logistic Regression
+Battleship,1,1,numerical_only,Logistic Regression
+Krull,0,0,numerical_only,Logistic Regression
+A Sound of Thunder,0,0,numerical_only,Logistic Regression
+Super,0,0,numerical_only,Logistic Regression
+"First Love, Last Rites",0,0,numerical_only,Logistic Regression
+Aliens in the Attic,1,0,numerical_only,Logistic Regression
+The Other Woman,1,1,numerical_only,Logistic Regression
+The Sitter,0,1,numerical_only,Logistic Regression
+The Passion of the Christ,1,1,numerical_only,Logistic Regression
+Redacted,0,0,numerical_only,Logistic Regression
+Kill Bill: Vol. 2,1,1,numerical_only,Logistic Regression
+Quarantine,0,0,numerical_only,Logistic Regression
+Insidious,1,0,numerical_only,Logistic Regression
+The Perfect Game,0,0,numerical_only,Logistic Regression
+Tucker and Dale vs Evil,0,0,numerical_only,Logistic Regression
+The Black Stallion,0,0,numerical_only,Logistic Regression
+The Order,0,0,numerical_only,Logistic Regression
+Hellboy II: The Golden Army,1,1,numerical_only,Logistic Regression
+L!fe Happens,0,0,numerical_only,Logistic Regression
+Still Alice,0,0,numerical_only,Logistic Regression
+Ice Age,1,1,numerical_only,Logistic Regression
+Family Plot,0,0,numerical_only,Logistic Regression
+47 Ronin,1,1,numerical_only,Logistic Regression
+Home Fries,0,0,numerical_only,Logistic Regression
+While We're Young,0,0,numerical_only,Logistic Regression
+Enough Said,0,0,numerical_only,Logistic Regression
+Silent Hill: Revelation 3D,1,0,numerical_only,Logistic Regression
+Mama,1,1,numerical_only,Logistic Regression
+Schindler's List,1,1,numerical_only,Logistic Regression
+Videodrome,0,0,numerical_only,Logistic Regression
+Chronicle,1,1,numerical_only,Logistic Regression
+Nightcrawler,0,1,numerical_only,Logistic Regression
+Go,0,0,numerical_only,Logistic Regression
+Dick Tracy,1,1,numerical_only,Logistic Regression
+Transformers,1,1,numerical_only,Logistic Regression
+Reno 911!: Miami,0,0,numerical_only,Logistic Regression
+Black Rain,0,0,numerical_only,Logistic Regression
+Spanglish,1,1,numerical_only,Logistic Regression
+High School Musical 2,0,1,numerical_only,Logistic Regression
+1911,0,0,numerical_only,Logistic Regression
+Hostel,1,0,numerical_only,Logistic Regression
+Bringing Down the House,1,0,numerical_only,Logistic Regression
+Coach Carter,1,1,numerical_only,Logistic Regression
+Basquiat,0,0,numerical_only,Logistic Regression
+Safe House,1,1,numerical_only,Logistic Regression
+Where the Wild Things Are,1,1,numerical_only,Logistic Regression
+What Lies Beneath,1,1,numerical_only,Logistic Regression
+Friday the 13th: The Final Chapter,0,0,numerical_only,Logistic Regression
+A Bug's Life,1,1,numerical_only,Logistic Regression
+Johnny English,1,1,numerical_only,Logistic Regression
+Underworld,1,1,numerical_only,Logistic Regression
+The Purge: Anarchy,1,1,numerical_only,Logistic Regression
+The Shawshank Redemption,0,1,numerical_only,Logistic Regression
+Nine 1/2 Weeks,0,0,numerical_only,Logistic Regression
+Up in the Air,1,1,numerical_only,Logistic Regression
+The Assassin,0,0,numerical_only,Logistic Regression
+The Back-Up Plan,1,1,numerical_only,Logistic Regression
+Armored,0,0,numerical_only,Logistic Regression
+Les Misérables,1,1,numerical_only,Logistic Regression
+A Nightmare on Elm Street Part 2: Freddy's Revenge,0,0,numerical_only,Logistic Regression
+Catch a Fire,0,0,numerical_only,Logistic Regression
+The Mummy: Tomb of the Dragon Emperor,1,1,numerical_only,Logistic Regression
+Blade: Trinity,1,1,numerical_only,Logistic Regression
+The Wash,0,0,numerical_only,Logistic Regression
+Race to Witch Mountain,1,1,numerical_only,Logistic Regression
+In the Heart of the Sea,1,1,numerical_only,Logistic Regression
+The Snow Queen,0,0,numerical_only,Logistic Regression
+RED,1,1,numerical_only,Logistic Regression
+Couples Retreat,1,1,numerical_only,Logistic Regression
+The Divide,0,0,numerical_only,Logistic Regression
+Escape from Planet Earth,1,1,numerical_only,Logistic Regression
+Sex Tape,1,1,numerical_only,Logistic Regression
+Righteous Kill,1,1,numerical_only,Logistic Regression
+Kids,0,0,numerical_only,Logistic Regression
+May,0,0,numerical_only,Logistic Regression
+Road Trip,1,1,numerical_only,Logistic Regression
+Four Brothers,1,1,numerical_only,Logistic Regression
+Australia,0,1,numerical_only,Logistic Regression
+House of Flying Daggers,1,1,numerical_only,Logistic Regression
+Only God Forgives,0,0,numerical_only,Logistic Regression
+Neighbors 2: Sorority Rising,1,1,numerical_only,Logistic Regression
+The Incredible Burt Wonderstone,0,1,numerical_only,Logistic Regression
+Salt,1,1,numerical_only,Logistic Regression
+Public Enemies,1,1,numerical_only,Logistic Regression
+Spy Kids: All the Time in the World,1,0,numerical_only,Logistic Regression
+Howards End,0,0,numerical_only,Logistic Regression
+The Legend of Hercules,1,1,numerical_only,Logistic Regression
+Bruce Almighty,1,1,numerical_only,Logistic Regression
+"The Good, the Bad and the Ugly",0,1,numerical_only,Logistic Regression
+The Boondock Saints II: All Saints Day,0,0,numerical_only,Logistic Regression
+Charly,0,0,numerical_only,Logistic Regression
+Sherrybaby,0,0,numerical_only,Logistic Regression
+Lost in Translation,1,1,numerical_only,Logistic Regression
+Batman Begins,1,1,numerical_only,Logistic Regression
+Harry Potter and the Philosopher's Stone,1,1,numerical_only,Logistic Regression
+The Final Destination,1,1,numerical_only,Logistic Regression
+Diary of the Dead,0,0,numerical_only,Logistic Regression
+Basic,0,0,numerical_only,Logistic Regression
+Human Traffic,0,0,numerical_only,Logistic Regression
+Absolute Power,0,1,numerical_only,Logistic Regression
+The Deep End of the Ocean,0,0,numerical_only,Logistic Regression
+Battle for the Planet of the Apes,0,0,numerical_only,Logistic Regression
+Pete's Dragon,1,1,numerical_only,Logistic Regression
+The Crocodile Hunter: Collision Course,0,0,numerical_only,Logistic Regression
+15 Minutes,1,1,numerical_only,Logistic Regression
+Excessive Force,0,0,numerical_only,Logistic Regression
+The Last House on the Left,0,0,numerical_only,Logistic Regression
+"An Alan Smithee Film: Burn, Hollywood, Burn",0,0,numerical_only,Logistic Regression
+Dances with Wolves,1,1,numerical_only,Logistic Regression
+Braveheart,1,1,numerical_only,Logistic Regression
+8 Mile,1,1,numerical_only,Logistic Regression
+Gremlins 2: The New Batch,0,1,numerical_only,Logistic Regression
+My Week with Marilyn,0,0,numerical_only,Logistic Regression
+Down in the Valley,0,0,numerical_only,Logistic Regression
+The Pacifier,1,1,numerical_only,Logistic Regression
+Sicko,0,0,numerical_only,Logistic Regression
+A Cinderella Story,1,1,numerical_only,Logistic Regression
+Scary Movie 4,1,1,numerical_only,Logistic Regression
+Zombieland,1,1,numerical_only,Logistic Regression
+Antitrust,0,0,numerical_only,Logistic Regression
+The History Boys,0,0,numerical_only,Logistic Regression
+GoodFellas,0,1,numerical_only,Logistic Regression
+Event Horizon,0,1,numerical_only,Logistic Regression
+Water for Elephants,1,1,numerical_only,Logistic Regression
+Hot Pursuit,0,1,numerical_only,Logistic Regression
+Here Comes the Boom,1,1,numerical_only,Logistic Regression
+Once Upon a Time in the West,0,1,numerical_only,Logistic Regression
+Far from Heaven,0,0,numerical_only,Logistic Regression
+Beneath the Planet of the Apes,0,0,numerical_only,Logistic Regression
+The Color of Money,1,0,numerical_only,Logistic Regression
+Nebraska,0,0,numerical_only,Logistic Regression
+Boiler Room,0,0,numerical_only,Logistic Regression
+Mr. Popper's Penguins,1,1,numerical_only,Logistic Regression
+The Hurt Locker,0,1,numerical_only,Logistic Regression
+Sausage Party,1,1,numerical_only,Logistic Regression
+Morning Glory,1,1,numerical_only,Logistic Regression
+Wish I Was Here,0,0,numerical_only,Logistic Regression
+How to Train Your Dragon,1,1,numerical_only,Logistic Regression
+Stay Alive,0,0,numerical_only,Logistic Regression
+The Gift,1,0,numerical_only,Logistic Regression
+The Peanuts Movie,1,1,numerical_only,Logistic Regression
+Oceans,0,0,numerical_only,Logistic Regression
+Unforgiven,1,1,numerical_only,Logistic Regression
+And So It Goes,0,0,numerical_only,Logistic Regression
+The Grey,1,1,numerical_only,Logistic Regression
+"Lock, Stock and Two Smoking Barrels",0,0,numerical_only,Logistic Regression
+Tears of the Sun,1,1,numerical_only,Logistic Regression
+The Class,0,0,numerical_only,Logistic Regression
+The Man Who Knew Too Little,0,0,numerical_only,Logistic Regression
+Thirteen,0,0,numerical_only,Logistic Regression
+Divergent,1,1,numerical_only,Logistic Regression
+No Good Deed,1,0,numerical_only,Logistic Regression
+The Bourne Legacy,1,1,numerical_only,Logistic Regression
+Mongol: The Rise of Genghis Khan,0,0,numerical_only,Logistic Regression
+"Hail, Caesar!",1,1,numerical_only,Logistic Regression
+A Most Violent Year,0,1,numerical_only,Logistic Regression
+Epic Movie,1,0,numerical_only,Logistic Regression
+The Hangover,1,1,numerical_only,Logistic Regression
+The Bad News Bears,0,0,numerical_only,Logistic Regression
+Honey,1,0,numerical_only,Logistic Regression
+The Trouble with Harry,0,0,numerical_only,Logistic Regression
+The Perez Family,0,0,numerical_only,Logistic Regression
+The Exorcist,1,1,numerical_only,Logistic Regression
+Head Over Heels,0,0,numerical_only,Logistic Regression
+Soldier,0,1,numerical_only,Logistic Regression
+27 Dresses,1,1,numerical_only,Logistic Regression
+Gracie,0,0,numerical_only,Logistic Regression
+Pirates of the Caribbean: At World's End,1,1,numerical_only,Logistic Regression
+What's Your Number?,0,1,numerical_only,Logistic Regression
+Unbreakable,1,1,numerical_only,Logistic Regression
+Fiza,0,0,numerical_only,Logistic Regression
+Street Kings,1,0,numerical_only,Logistic Regression
+Good Kill,0,0,numerical_only,Logistic Regression
+RockNRolla,0,1,numerical_only,Logistic Regression
+Bloodsport,0,0,numerical_only,Logistic Regression
+Your Sister's Sister,0,0,numerical_only,Logistic Regression
+How to Lose a Guy in 10 Days,1,1,numerical_only,Logistic Regression
+Breakdown,0,0,numerical_only,Logistic Regression
+Step Up 3D,1,1,numerical_only,Logistic Regression
+Welcome to Mooseport,0,0,numerical_only,Logistic Regression
+About Time,1,1,numerical_only,Logistic Regression
+Firewall,1,1,numerical_only,Logistic Regression
+Highlander: Endgame,0,0,numerical_only,Logistic Regression
+Into the Storm,1,1,numerical_only,Logistic Regression
+It's Complicated,1,1,numerical_only,Logistic Regression
+Grindhouse,0,1,numerical_only,Logistic Regression
+The Walk,1,1,numerical_only,Logistic Regression
+Rock of Ages,1,1,numerical_only,Logistic Regression
+Halloween 5: The Revenge of Michael Myers,0,0,numerical_only,Logistic Regression
+The Pirates! In an Adventure with Scientists!,1,1,numerical_only,Logistic Regression
+Hobo with a Shotgun,0,0,numerical_only,Logistic Regression
+True Lies,1,1,numerical_only,Logistic Regression
+The To Do List,0,0,numerical_only,Logistic Regression
+GoldenEye,1,1,numerical_only,Logistic Regression
+Mirrormask,0,0,numerical_only,Logistic Regression
+The Jacket,0,0,numerical_only,Logistic Regression
+Runner Runner,1,1,numerical_only,Logistic Regression
+"Good Night, and Good Luck.",1,0,numerical_only,Logistic Regression
+D-Tox,0,0,numerical_only,Logistic Regression
+Sex Drive,0,0,numerical_only,Logistic Regression
+Journey from the Fall,0,0,numerical_only,Logistic Regression
+The Blair Witch Project,1,0,numerical_only,Logistic Regression
+Friday the 13th: A New Beginning,0,0,numerical_only,Logistic Regression
+Knockaround Guys,0,0,numerical_only,Logistic Regression
+Son of God,1,0,numerical_only,Logistic Regression
+Gangster Squad,1,1,numerical_only,Logistic Regression
+Jeepers Creepers,1,0,numerical_only,Logistic Regression
+Jason X,0,0,numerical_only,Logistic Regression
+The Three Musketeers,1,1,numerical_only,Logistic Regression
+Mallrats,0,0,numerical_only,Logistic Regression
+Flipped,0,0,numerical_only,Logistic Regression
+Brother,0,0,numerical_only,Logistic Regression
+New Nightmare,0,0,numerical_only,Logistic Regression
+Spaced Invaders,0,0,numerical_only,Logistic Regression
+Lucy,1,1,numerical_only,Logistic Regression
+Beerfest,0,0,numerical_only,Logistic Regression
+Death at a Funeral,0,0,numerical_only,Logistic Regression
+The Witch,0,0,numerical_only,Logistic Regression
+Naturally Native,0,0,numerical_only,Logistic Regression
+Æon Flux,1,1,numerical_only,Logistic Regression
+Ladyhawke,0,0,numerical_only,Logistic Regression
+The Impossible,1,1,numerical_only,Logistic Regression
+She Done Him Wrong,0,0,numerical_only,Logistic Regression
+The Hunchback of Notre Dame,1,1,numerical_only,Logistic Regression
+Man of the Year,0,0,numerical_only,Logistic Regression
+Highlander,0,1,numerical_only,Logistic Regression
+Live and Let Die,1,0,numerical_only,Logistic Regression
+Monsters University,1,1,numerical_only,Logistic Regression
+Six-String Samurai,0,0,numerical_only,Logistic Regression
+Dream House,0,1,numerical_only,Logistic Regression
+Birdman,1,1,numerical_only,Logistic Regression
+Porky's,1,0,numerical_only,Logistic Regression
+The Hunger Games: Mockingjay - Part 2,1,1,numerical_only,Logistic Regression
+Epic,1,1,numerical_only,Logistic Regression
+Unfinished Business,0,1,numerical_only,Logistic Regression
+Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,0,0,numerical_only,Logistic Regression
+Stormbreaker,0,0,numerical_only,Logistic Regression
+Awake,0,1,numerical_only,Logistic Regression
+Drive Angry,0,1,numerical_only,Logistic Regression
+A Beautiful Mind,1,1,numerical_only,Logistic Regression
+Shadow Conspiracy,0,0,numerical_only,Logistic Regression
+Flirting with Disaster,0,0,numerical_only,Logistic Regression
+Against the Ropes,0,0,numerical_only,Logistic Regression
+Unleashed,0,1,numerical_only,Logistic Regression
+Center Stage,0,0,numerical_only,Logistic Regression
+A Walk to Remember,0,1,numerical_only,Logistic Regression
+Jersey Girl,0,1,numerical_only,Logistic Regression
+Sahara,1,1,numerical_only,Logistic Regression
+Casablanca,0,0,numerical_only,Logistic Regression
+It's All Gone Pete Tong,0,0,numerical_only,Logistic Regression
+Mean Girls,1,1,numerical_only,Logistic Regression
+Rio 2,1,1,numerical_only,Logistic Regression
+Dogtooth,0,1,numerical_only,Logistic Regression
+Two Brothers,1,1,numerical_only,Logistic Regression
+The Thief and the Cobbler,0,0,numerical_only,Logistic Regression
+The Descendants,1,1,numerical_only,Logistic Regression
+Play It to the Bone,0,0,numerical_only,Logistic Regression
+Pan's Labyrinth,1,1,numerical_only,Logistic Regression
+Friday the 13th Part VI: Jason Lives,0,0,numerical_only,Logistic Regression
+Harry Potter and the Half-Blood Prince,1,1,numerical_only,Logistic Regression
+Tupac: Resurrection,0,0,numerical_only,Logistic Regression
+The Wrestler,0,0,numerical_only,Logistic Regression
+X-Men Origins: Wolverine,1,1,numerical_only,Logistic Regression
+Babe: Pig in the City,1,1,numerical_only,Logistic Regression
+Murderball,0,0,numerical_only,Logistic Regression
+Joy Ride,0,0,numerical_only,Logistic Regression
+Mad Max 2: The Road Warrior,0,0,numerical_only,Logistic Regression
+3000 Miles to Graceland,0,0,numerical_only,Logistic Regression
+The Untouchables,1,1,numerical_only,Logistic Regression
+Cold Mountain,1,1,numerical_only,Logistic Regression
+The Kite Runner,1,0,numerical_only,Logistic Regression
+The Game Plan,1,1,numerical_only,Logistic Regression
+The Haunted Mansion,1,1,numerical_only,Logistic Regression
+Strange Wilderness,0,0,numerical_only,Logistic Regression
+The Flintstones in Viva Rock Vegas,1,0,numerical_only,Logistic Regression
+The Last Emperor,0,1,numerical_only,Logistic Regression
+Home on the Range,1,1,numerical_only,Logistic Regression
+Four Rooms,0,0,numerical_only,Logistic Regression
+A Nightmare on Elm Street 5: The Dream Child,0,0,numerical_only,Logistic Regression
+Ghost,1,1,numerical_only,Logistic Regression
+Freaky Friday,1,1,numerical_only,Logistic Regression
+Transporter 2,1,1,numerical_only,Logistic Regression
+The Road,0,1,numerical_only,Logistic Regression
+Austin Powers: The Spy Who Shagged Me,1,1,numerical_only,Logistic Regression
+The Lovely Bones,1,1,numerical_only,Logistic Regression
+Seven Samurai,0,0,numerical_only,Logistic Regression
+Big Eyes,0,1,numerical_only,Logistic Regression
+The Mechanic,0,1,numerical_only,Logistic Regression
+Mission: Impossible - Ghost Protocol,1,1,numerical_only,Logistic Regression
+Eden Lake,0,1,numerical_only,Logistic Regression
+The Wizard of Oz,0,0,numerical_only,Logistic Regression
+Rocky,1,0,numerical_only,Logistic Regression
+16 Blocks,1,1,numerical_only,Logistic Regression
+Prometheus,1,1,numerical_only,Logistic Regression
+The Visit,1,0,numerical_only,Logistic Regression
+Whip It,0,0,numerical_only,Logistic Regression
+Oliver!,0,0,numerical_only,Logistic Regression
+Troy,1,1,numerical_only,Logistic Regression
+Brigham City,0,0,numerical_only,Logistic Regression
+My Dog Tulip,0,0,numerical_only,Logistic Regression
+The Whole Ten Yards,0,0,numerical_only,Logistic Regression
+"Jeff, Who Lives at Home",0,0,numerical_only,Logistic Regression
+Surf's Up,1,1,numerical_only,Logistic Regression
+Punisher: War Zone,0,0,numerical_only,Logistic Regression
+Dead Poets Society,1,1,numerical_only,Logistic Regression
+The Big Year,0,0,numerical_only,Logistic Regression
+March of the Penguins,1,0,numerical_only,Logistic Regression
+Riddick,1,1,numerical_only,Logistic Regression
+Cars,1,1,numerical_only,Logistic Regression
+Street Fighter: The Legend of Chun-Li,0,0,numerical_only,Logistic Regression
+Scrooged,1,1,numerical_only,Logistic Regression
+The Muppet Christmas Carol,0,0,numerical_only,Logistic Regression
+The Lake House,1,1,numerical_only,Logistic Regression
+Eraserhead,0,0,numerical_only,Logistic Regression
+Cirque du Freak: The Vampire's Assistant,0,1,numerical_only,Logistic Regression
+Y Tu Mamá También,0,0,numerical_only,Logistic Regression
+Cradle 2 the Grave,1,0,numerical_only,Logistic Regression
+National Lampoon’s Van Wilder,0,0,numerical_only,Logistic Regression
+Reds,0,0,numerical_only,Logistic Regression
+Contraband,1,1,numerical_only,Logistic Regression
+Not Another Teen Movie,1,0,numerical_only,Logistic Regression
+Dear John,1,1,numerical_only,Logistic Regression
+The Royal Tenenbaums,1,1,numerical_only,Logistic Regression
+Argo,1,1,numerical_only,Logistic Regression
+Three Kings,1,1,numerical_only,Logistic Regression
+The Quiet,0,0,numerical_only,Logistic Regression
+Mao's Last Dancer,0,0,numerical_only,Logistic Regression
+Madea's Family Reunion,1,0,numerical_only,Logistic Regression
+Taxi to the Dark Side,0,0,numerical_only,Logistic Regression
+Big Miracle,0,0,numerical_only,Logistic Regression
+Rise of the Guardians,1,1,numerical_only,Logistic Regression
+Die Hard 2,1,1,numerical_only,Logistic Regression
+Our Idiot Brother,0,0,numerical_only,Logistic Regression
+The Edge,0,1,numerical_only,Logistic Regression
+Four Christmases,1,1,numerical_only,Logistic Regression
+Butch Cassidy and the Sundance Kid,1,0,numerical_only,Logistic Regression
+Ghost Ship,1,1,numerical_only,Logistic Regression
+Little Man,1,1,numerical_only,Logistic Regression
+Paparazzi,0,0,numerical_only,Logistic Regression
+Underworld: Rise of the Lycans,1,1,numerical_only,Logistic Regression
+Ocean's Thirteen,1,1,numerical_only,Logistic Regression
+Prom Night,0,0,numerical_only,Logistic Regression
+L.A. Confidential,1,1,numerical_only,Logistic Regression
+Saw V,1,0,numerical_only,Logistic Regression
+Dirty Grandpa,1,1,numerical_only,Logistic Regression
+Space Pirate Captain Harlock,0,1,numerical_only,Logistic Regression
+Love Actually,1,1,numerical_only,Logistic Regression
