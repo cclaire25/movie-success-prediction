@@ -26,7 +26,6 @@ The project includes data exploration, feature engineering, supervised model com
   - figures/
   - predictions/
   - tables/
-- final_report.pdf
 - presentation_slides.pdf
 
 ## Dataset
